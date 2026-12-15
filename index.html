@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101120"><meta name="apple-mobile-web-app-capable" content="yes"><title>ET.LASER Tycoon • Empire 19.0</title>
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101120"><meta name="apple-mobile-web-app-capable" content="yes"><title>ET.LASER Tycoon • Industrial Empire 20.0</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#f5f6ff;background:#0d0e19;font:14px/1.38 -apple-system,BlinkMacSystemFont,Arial,sans-serif;--g:#c4ff30;--l:#35384e;--a:#6af8ee}button{font:inherit;color:inherit;cursor:pointer;background:#27293c;border:1px solid #40435a;border-radius:8px;padding:9px;font-weight:700;touch-action:manipulation}button:hover{border-color:var(--g);filter:brightness(1.13)}button:active{transform:translateY(1px)}.on,button.buy{background:var(--g);color:#141622;border-color:#ccff68}header,footer,main,.row{display:flex;align-items:center;gap:6px}header{height:64px;border-bottom:1px solid var(--l);padding:0 12px;white-space:nowrap}strong{font-size:clamp(17px,2vw,32px);font-style:italic;letter-spacing:-1px;font-weight:1000;margin-right:auto}em,b{color:var(--g)}em{font-size:.62em;letter-spacing:0}header button{background:transparent;padding:5px 10px}small,.muted{display:block;color:#aeb5cc;font-size:12px;font-weight:500}#cash{color:var(--g);font-size:clamp(15px,1.65vw,24px);line-height:1.15}main{height:calc(100dvh - 64px);align-items:stretch;gap:0}nav{width:80px;padding:10px 5px;background:#101120;display:flex;flex-direction:column;gap:9px;border-right:1px solid var(--l)}nav button{font-size:12px;padding:9px 0;background:none;border-color:transparent}nav svg{display:block;width:30px;margin:0 auto 5px}nav button:last-child{margin-top:auto}aside{width:clamp(254px,22vw,344px);background:#171927;display:flex;flex-direction:column;border-right:1px solid var(--l)}#panel{overflow:auto;padding:12px;scrollbar-width:thin;scrollbar-color:#454866 transparent;flex:1}h2,h3,p{margin:0 0 8px}h2{font-size:19px}h3{font-size:15px}p{color:#c7ccdf;font-size:13px}.row>*{flex:1}.row{margin-bottom:6px}.row button{padding:7px 4px;font-size:12px}.card{padding:12px;margin:0 0 10px;background:#202235;border:1px solid var(--l);border-radius:11px;overflow-wrap:anywhere}.card:last-child{margin-bottom:0}#panel button{width:100%;margin:3px 0}#panel button:not(.buy,.on){text-align:left}.buy small,.on small{color:#36441b}label{display:flex;justify-content:space-between;font-size:13px;border-bottom:1px solid #ffffff0f;padding:5px 0;gap:4px}label span{font-weight:bold;white-space:nowrap}.a{color:var(--a)}.red{color:#ff9799}#pt{padding:12px;border-bottom:1px solid var(--l);display:flex;align-items:center;gap:8px;font-size:17px;font-weight:bold}#pt button{padding:3px 9px}#pt button:last-child{margin-left:auto}section{flex:1;min-width:0;display:flex;flex-direction:column;background:radial-gradient(#363044,#111320)}#view{flex:1;min-height:0;display:grid;place-items:center;overflow:hidden;position:relative}canvas{width:100%;height:100%;position:absolute;object-fit:contain;cursor:pointer;image-rendering:pixelated}footer{min-height:54px;padding:8px 14px;justify-content:space-between;background:#161827;border-top:1px solid var(--l);font-size:13px;font-weight:600;flex-wrap:wrap}progress{accent-color:var(--g);width:100%;height:12px}.portrait{width:62px;height:68px;background:url(img0.webp) 0 0/400% auto;float:left;margin-right:8px;border-radius:8px;background-color:#39384c}#toast,#plus{position:absolute;bottom:3%;max-width:90%;pointer-events:none;background:#101226f5;color:var(--g);padding:9px 18px;font-weight:bold;border-radius:8px;opacity:0;transition:.3s}#plus{bottom:20%;font-size:22px}#hint{padding:12px;background:#212036;border-top:2px solid #45435c;font-size:13px}#hint button{width:100%;margin-top:7px}#topline{padding:7px 12px;background:#191b2a;display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:8px}#topline button{padding:4px 8px}#setup{position:fixed;inset:0;background:#09091987;display:grid;place-items:center;backdrop-filter:blur(4px)}article{width:min(420px,95vw);padding:24px;border:1px solid #63597e;background:#121321f7;border-radius:17px;box-shadow:0 24px 80px #060711aa}article button{width:100%;margin:6px 0;padding:14px;font-size:17px}article strong{display:block;margin-bottom:12px;font-size:30px}#setup[hidden],aside[hidden]{display:none}
 @media(max-width:970px){header strong em,#sound,#tune{display:none}header{padding:0 5px}header button{font-size:12px;padding:5px}nav{width:65px}nav button{font-size:10px}footer{font-size:11px}#topline{font-size:11px}}
@@ -55,7 +55,7 @@
 </style>
 <header><button id="phoneCity" onclick="phoneSheet('cities')"></button><strong>ET.LASER <em>TYCOON</em></strong><div id="cities"></div><button id="day" onclick="go(2,'report')"></button><button id="cash" onclick="go(2,'cash')"></button><button id="speed" onclick="speedUp()">1×</button><button id="pause" onclick="pauseGame()">Ⅱ</button><button id="sound" onclick="mute()">♫</button><button id="tune" onclick="go(0,'radio')">♫ Радио</button></header>
 <main><nav id="nav"></nav><aside id="side"><div id="pt"></div><div id="panel"></div><div id="hint"></div></aside><section><div title="За смену по всей сети. Расходы включают зарплаты, аренду, налог, материалы и рекламу." id="metrics"></div><div id="topline"></div><div id="quest170"></div><div id="view"><canvas id="cv" width="1536" height="1024"></canvas><div id="plus"></div><div id="toast"></div></div><footer id="foot"></footer><div id="dock120" role="group" aria-label="Отделы"></div><button id="resumeSheet" onclick="$('side').hidden=false;render()">Открыть панель ↑</button></section></main><div id="handbar"><button onclick="jump120(0)"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 20V4H20V20ZM8 12H16M12 8V16"/></svg>Клиника</button><button onclick="phoneSheet('work')"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3H10V10H3ZM14 3H21V10H14ZM3 14H10V21H3ZM14 14H21V21H14Z"/></svg>Отделы</button><button onclick="open181(-1,4,'group190')"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 21V10H9V21ZM9 21V3H15V21ZM15 21V7H21V21Z"/></svg>Холдинг</button><button onclick="open181(-1,4,'steps181')"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 2L4 14H11L10 22L20 9H13Z"/></svg>Совет</button><button onclick="phoneSheet('main')"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 6H21M3 12H21M3 18H21"/></svg>Меню</button></div><dialog id="phoneMenu"></dialog>
-<div id="setup"><article><div class="cover8"><div>ET.LASER<br><b>TYCOON</b></div></div><div class="play8"><div class="tag8">19.0 EMPIRE　/　ET.GROUP</div><h2>EVIL TATTOO</h2><p>Здесь началась история ET.LASER. Выбирай «Истоки» для знакомства с холдингом или кампанию с первого клиента.</p><a class="how" href="guide.html" target="_blank" rel="noopener">Как играть <span>Открыть гид ↗</span></a><div id="slots"></div><small>Сохранение в этом браузере · 100 секунд за смену</small></div></article></div>
+<div id="setup"><article><div class="cover8"><div>ET.LASER<br><b>TYCOON</b></div></div><div class="play8"><div class="tag8">20.0 INDUSTRIAL　/　ET.GROUP</div><h2>ET INDUSTRIES</h2><p>Запусти завод и покори мировой рынок. Для старта с одного кабинета выбери «Кампания».</p><a class="how" href="guide.html" target="_blank" rel="noopener">Как играть <span>Открыть гид ↗</span></a><div id="slots"></div><small>Сохранение в этом браузере · 100 секунд за смену</small></div></article></div>
 <audio id="song"></audio><img hidden id="body100" src="img2.webp"><audio id="mp0" preload="none" src="img3.mp3"></audio><audio id="mp1" preload="none" src="img4.mp3"></audio><audio id="mp2" preload="none" src="img5.mp3"></audio><audio id="mp3" preload="none" src="img6.mp3"></audio><img hidden id="atlas" src="img7.webp"><img hidden id="sprites" src="img8.webp"><img hidden id="hall" src="img9.webp">
 <img hidden id="flash" src="img10.webp">
 <div hidden id="dialog95"><div><button style="float:right" onclick="leave95()">×</button><canvas id="face95" width="84" height="84"></canvas><strong id="name95"></strong><p id="quote95"></p><b id="tat95"></b><canvas width="360" height="360" id="skin95"></canvas><div style="background:#393648"><div id="meter95"></div></div><p id="status95"></p><button hidden id="pitch101" onclick="pitch101()"></button><button class="buy" id="take95" onclick="leave95(true)"></button></div></div>
@@ -192,7 +192,7 @@ main>section{grid-column:2;grid-row:1}#side{grid-column:1;grid-row:1}#side[hidde
 function phoneSheet(mode){
  let menu=$('phoneMenu'),b=B()
  let lists={
- main:[['Мир',4,'map190'],['Деньги',4,'report190'],['Управление',4,'manage190'],['EVIL',4,'evil190'],['Виктор',4,'life190'],['Пульт',4,''],['Сеть · '+unread181(),4,'inbox181'],['Достижения',0,'goals'],['Коллекции',4,'more190'],['Сезон',0,'season'],['Сервис',0,'service'],['Радио',0,'radio']],
+ main:[['Завод',4,'ind20'],['Академия',1,'school'],['Мир',4,'map190'],['Деньги',4,'report190'],['Управление',4,'manage190'],['EVIL',4,'evil190'],['Виктор',4,'life190'],['Пульт',4,''],['Сеть · '+unread181(),4,'inbox181'],['Достижения',0,'goals'],['Коллекции',4,'more190'],['Сезон',0,'season'],['Сервис',0,'service'],['Радио',0,'radio']],
  work:[['Продажи',2,'sales'],['Реклама',2,'ads'],['Цены',2,'price'],['Команда',1,''],['Касса',2,'cash'],['Курсы',2,'courses'],['Управляющий',1,'boss'],['Очередь',0,'load'],['Отзывы',2,'reviews'],['Beauty',2,'beauty'],['Витрина',2,'care'],['Открыть город',3,'']]
  }
  let items=mode==='cities'?G.branches.map((y,i)=>btn(cities[i]+'<small>'+rub(y.s.cash)+'</small>',"phoneClose();city("+i+")",y===b?'on':'')).join(''):lists[mode].map(([n,t,p])=>btn(n,"phoneClose();open181(-1,"+t+",'"+p+"')")).join('')
@@ -222,10 +222,11 @@ function corp190(){
 }
 function init190(slot,old){
  let g=corp190()
- if(!old&&slot===5){
+ if(!old&&(slot===5||slot===6)){
  G.cash=G.previous=g.start=50e6;G.turnover=80e6;G.floor170=5e6
  let b=B();b.tab=4;b.path[4]='evil190';g.artists=2;g.next=now()+14
- school130(b).open=true;b.r[0].skill=3;G.items.push(5)
+ school130(b).open=true;b.r[0].skill=3;if(!has(5))G.items.push(5)
+ if(slot===6){G.cash=G.previous=g.start=150e6;b.path[4]='ind20'}
  for(let y of G.branches)enable140(y)
  }
 }
@@ -347,7 +348,7 @@ function run190(k,i=0){
  transfer190(4,Math.round(price190[s.l-1]*(s.kind===2?1.25:1)),'Поставка '+firms190[r.foe],true);break
  case 'install':{
  let room=b.r[i];if(!s||!room||!laser9(i)||room.et190>=s.l)return
- g.stock.shift();room.et190=s.l;room.etFast=s.kind===0;g.installedCount=(g.installedCount||0)+1;room.l=Math.max(room.l,Math.min(15,1+2*s.l));room.wear=0;break}
+ g.stock.shift();delete room.etModel20;room.et190=s.l;room.etFast=s.kind===0;g.installedCount=(g.installedCount||0)+1;room.l=Math.max(room.l,Math.min(15,1+2*s.l));room.wear=0;break}
  case 'course':if(g.course||!G.branches.some(z=>z.school130?.open)||!charge190(5,95000,'Подготовка партнёров'))return
  g.course=now()+180;break
  case 'deal':{
@@ -444,7 +445,7 @@ function inkReward190(c){
 
 const homes190=[['Лофт над студией',1e6],['Пентхаус на Неве',10e6],['Вилла у моря',60e6],['Остров',500e6]]
 const travelList190=[['Амальфи',1e5,'+2 связи и отдых'],['Осака Ink',4e5,'+5 связей и 8 смен гостей EVIL'],['Сеул',1e6,'+8 связей и ускорение ET.TECH на 10 смен']]
-const pages190={evil190:'EVIL TATTOO',group190:'ET.GROUP',map190:'Мировой рынок',tech190:'ET.TECH',fr190:'Франшиза',show190:'Конференции',life190:'Жизнь Виктора',report190:'Деньги группы',manage190:'Управление',more190:'Коллекции'}
+const pages190={ind20:'ET Industries',evil190:'EVIL TATTOO',group190:'ET.GROUP',map190:'Мировой рынок',tech190:'ET.TECH',fr190:'Франшиза',show190:'Конференции',life190:'Жизнь Виктора',report190:'Деньги группы',manage190:'Управление',more190:'Коллекции'}
 const routes190=[[4,'evil190'],[0,''],[2,'beauty'],[4,'dermo'],[4,'tech190'],[1,'school'],[4,'fr190'],[4,'show190'],[4,'map190'],[4,'life190'],[4,'report190']]
 function section190(i){let [t,x]=routes190[i];open181(-1,t,x)}
 const do190=(text,k,i=0,on=false)=>btn(text,"run190('"+k+"',"+i+")",on?'buy':'')
@@ -455,7 +456,7 @@ function nav190(b,x){
  let paths=['M3 21V5H21V21ZM12 8V18M7 13H17','M12 2A10 10 0 1 0 12 22A10 10 0 1 0 12 2M2 12H22M12 2Q3 12 12 22Q21 12 12 2','M3 21V10H9V21ZM9 21V3H15V21ZM15 21V7H21V21Z','M3 5H20V20H3ZM20 10H13V15H20','M3 21Q3 13 10 13Q17 13 17 21M10 3A4 4 0 1 0 10 11A4 4 0 1 0 10 3M19 6V14M15 10H23','M2 5L7 11L12 3L17 11L22 5L19 18H5ZM5 21H19','M3 5H21V19H3ZM3 6L12 13L21 6','M3 7H21M3 12H21M3 17H21']
  return list.map(([name,t,z],i)=>btn('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="'+paths[i]+'"/></svg>'+name+(i===6&&unread181()?' · '+unread181():''),"open181(-1,"+t+",'"+z+"')",x===z&&b.tab===t?'on':'')).join('')+btn('Слоты','save();menu()')
 }
-function guide190(){
+function guide190(){if(page()==='ind20')return ['Цель · 80% рынка и 1 трлн ₽',nav20(3,'Настроить директора')];
  let g=corp190(),r=g.regions[g.area]
  if(!g.artists)return ['С чего всё началось',enter190('Открыть EVIL · 45 тыс.', 'evil190')]
  if(!g.shows&&!g.event)return ['Фестиваль даст связи',enter190('Организовать фестиваль','show190')]
@@ -467,11 +468,11 @@ function guide190(){
  if(r.quality<70)return ['Проверь качество',enter190('Аудит партнёров','fr190')]
  return ['Пока работают отделы',enter190('Выбрать рынок','map190')]
 }
-function page190(x,b){
+function page190(x,b){if(x==='ind20')return industryPage20();
  let g=corp190(),r=g.regions[g.area],s=g.stock[0],job=g.job,back=enter190('‹ Все компании','group190'),area=grid190(g.regions.map((z,i)=>do190(z.name,'area',i,i===g.area)).join(''))
  if(x==='more190')return card('Город',link('События',0,'event')+link('Отзывы',2,'reviews')+link('Косметика',2,'care')+link('Весь бизнес',2,'')+link('Сводка',0,'hub161'))+card('Вне смены',link('Сезон',0,'season')+link('Кассета',0,'story')+link('Альбом',0,'album')+link('Кубок',0,'cup')+link('Радио',0,'radio')+link('Достижения',0,'goals')+link('Главы',3,'road')+enter190('Личное','me181'))
- if(x==='manage190')return card('Штаб ET.GROUP',enter190('Пульт владельца','')+enter190('Автономия филиалов','status171')+link('Управляющий · '+cities[b.i],1,'boss')+link('Сотрудники',1,'')+link('Руководители',1,'leaders')+enter190('Совет директоров','council')+enter190('ИИ всей сети','aiHQ')+enter190('Комдир','cco')+enter190('Директор Dermo','chief181')+enter190('Стандарт аппаратов','fleet'))+link('Крупные проекты',3,'projects')+link('План экспансии',3,'hq')
- if(x==='group190')return hero170('ИСТОКИ  /  EVIL TATTOO','ET.GROUP','Из тату-студии в международный холдинг.')+card('Следующий шаг',guide190().join('<br>'))+divisions190.slice(0,9).map((n,i)=>btn(n+'　›','section190('+i+')',i===0?'hot170':'')).join('')+enter190('Личное состояние','life190')+enter190('Финансы группы','report190')+roadmap190()+card('Хроника',g.history.map(p).join(''))
+ if(x==='manage190')return nav20(3,'Директор завода')+link('Директор DERMO',4,'chief181')+link('Академия',1,'school')+ card('Штаб ET.GROUP',enter190('Пульт владельца','')+enter190('Автономия филиалов','status171')+link('Управляющий · '+cities[b.i],1,'boss')+link('Сотрудники',1,'')+link('Руководители',1,'leaders')+enter190('Совет директоров','council')+enter190('ИИ всей сети','aiHQ')+enter190('Комдир','cco')+enter190('Директор Dermo','chief181')+enter190('Стандарт аппаратов','fleet'))+link('Крупные проекты',3,'projects')+link('План экспансии',3,'hq')
+ if(x==='group190')return nav20(0,'ET INDUSTRIES · Завод')+nav20(5,'Личный портфель')+hero170('ИСТОКИ  /  EVIL TATTOO','ET.GROUP','Из тату-студии в международный холдинг.')+card('Следующий шаг',guide190().join('<br>'))+divisions190.slice(0,9).map((n,i)=>btn(n+'　›','section190('+i+')',i===0?'hot170':'')).join('')+enter190('Личное состояние','life190')+enter190('Финансы группы','report190')+roadmap190()+card('Хроника',g.history.map(p).join(''))
  if(x==='report190')return hero170('ET.GROUP  /  С ДАТЫ ПЕРЕХОДА',rub(G.cash),'Единая касса. Ниже денежный поток с покупками и вложениями. Общие налоги, аренда и зарплаты вынесены отдельно.')+
  line('На старте',rub(g.start))+line('Изменение',rub(G.cash-g.start))+link('Касса клиники',2,'cash')+enter190('Итоги филиалов','results181')+link('Инвестиции',3,'projects')+
  g.total.map(([a,c],i)=>card(divisions190[i],line('Приход',rub(a))+line('Расход',rub(c))+line('Разница',rub(a-c))+line('За смену',rub(g.book[i][0]-g.book[i][1])))).join('')+back
@@ -480,7 +481,7 @@ function page190(x,b){
  (g.artists<12?do190((g.artists?'Ещё мастер':'Открыть студию')+' · '+rub(45000*(g.artists+1)**2),'artist',0,true):'')+p('Место стоит 9 000 ₽ за смену. Мастера и материалы забирают 48% чека. Фестиваль и успешное шоу заполняют свободные кресла.'))+
  (g.artists?card('Запись через '+Math.max(0,g.next-now())+' с',styles190.map((n,i)=>i===2&&g.ink<20?p('Авторские после 20 работ'):do190(n+' · '+['8 500 / 18 с','16 500 / 27 с','29 000 / 42 с'][i],'style',i,g.mode===i)).join('')+p('Перекрытия дают заявку с каждой группы. В других режимах заявка появляется после каждых четырёх татуировок.')):'')+
  enter190('Набить тату вручную','ink160')+enter190('Устроить Tattoo Fest','show190')+enter190('Серия ухода Tattoo','lab181')+back
- if(x==='tech190')return hero170('ET.TECH   /   ЗАВОД',g.tech?'ET '+models190[g.tech-1]:'Бюро разработки','Сервис приносит 12 000 ₽ с поставленного аппарата за смену. Расходы завода 14 000 ₽ за уровень.')+
+ if(x==='tech190')return nav20(0,'Промышленный завод · 70 моделей')+hero170('ET.TECH   /   ФРАНШИЗЫ',g.tech?'ET '+models190[g.tech-1]:'Бюро разработки','Сервис приносит 12 000 ₽ с поставленного аппарата за смену. Расходы завода 14 000 ₽ за уровень.')+
  card('Производство',line('Поставлено',g.delivered)+line('На складе',g.stock.length+' / 12')+(job?p((job.type==='build'?'Сборка':'Испытания')+' · '+(job.end-now())+' с'):(
  g.tech?['Скорость в клинике','Себестоимость −22%','Продажа сопернику +25%'].map((m,i)=>do190(m,'strategy',i,g.strategy===i)).join('')+(g.stock.length<12?do190('Собрать · '+rub(unit190()),'build',0,true):p('Склад заполнен')):'')+
  (g.tech===7?p('★ Последнее поколение'):g.delivered+(g.installedCount||0)<g.tech*2?p('До разработки ещё поставок или установок · '+(g.tech*2-g.delivered-(g.installedCount||0))):do190('Разработка '+models190[g.tech]+' · '+rub(research190()),'research',0,!g.tech))))+
@@ -495,7 +496,7 @@ function page190(x,b){
  if(x==='map190')return hero170('ET.CAPITAL   /   '+r.name,shares190(r)+'% влияния',r.bought?'Сеть куплена · '+rub(r.bought*42000)+' за смену':firms190[r.foe]+' · сила '+r.power)+
  card('Экспансия',enter190('Франшиза или СП','fr190')+link('Собственный филиал',3,'')+link('Войны Beauty',3,'war180')+(r.bought?'':(r.lock>now()?p('Тендер через '+(r.lock-now())+' с'):do190('Тендер · 250 тыс. + 2 связи','fight'))+p('Шанс '+Math.round(Math.min(.95,.5+g.prestige*.012+g.joy*.002)*100)+'%. Победа ослабит соперника и снизит цену. Конкурент растёт каждые 4 смены.')+do190('Купить сеть · '+rub(target190(r)),'bid')+p('При покупке получишь '+rub(r.power*42000)+' за смену до налога.')))+area+back
  if(x==='show190')return hero170('ET.MEDIA   /   ГАЛУШИН',g.shows+' событий','Аудиторию растят EVIL, партнёры, связи и YouTube. При радости от 70 — ещё +25%.')+card('Афиша',g.event?p(summits190[g.event.i]+' · '+(g.event.end-now())+' с'):G.creator180?.film?p('Дождись премьеры шоу'):g.trip||G.trip110?p('Виктор в отъезде'):summits190.map((n,i)=>g.shows<i?p(n+' · нужно событий '+i):do190(n+' · '+rub([250000,2e6,30e6][i]),'event',i)+p('Прогноз '+attend190(i)+' гостей · билеты '+rub(attend190(i)*[4500,14000,23000][i]))).join(''))+p('Фестиваль приводит гостей в EVIL на 6 смен. Конференции выпускают специалистов. Каждое событие даёт связи и расходует 12 радости.')+p(g.lastShow||'')+enter190('YouTube','show180')+link('Академия',1,'school')+back
- if(x==='life190')return hero170('ВИКТОР   /   '+g.prestige+' авторитета',rub(g.wallet),'Личные деньги. Состояние с недвижимостью '+rub(g.wallet+g.assets))+enter190('Пульт владельца','')+
+ if(x==='life190')return nav20(5,'Инвестиции · '+fmt20(wallet20()))+hero170('ВИКТОР   /   '+g.prestige+' авторитета',rub(g.wallet),'Личные деньги. Состояние с недвижимостью '+rub(g.wallet+g.assets+wallet20()))+enter190('Пульт владельца','')+
  card('Дивиденды',line('Касса группы',rub(G.cash))+[1e5,1e6,1e7].map(n=>do190('Вывести '+rub(n),'draw',n)).join('')+p('Вся сумма уйдёт из бизнеса.'))+
  card('Удовольствие · '+g.joy+'%',bar(g.joy,100)+line('Связи',g.contacts)+p('Помогает выиграть тендер и собрать зал. Каждая резиденция даёт +1 за смену при базовом расходе 1.')+(g.rank?line('Имущество',g.rank+' объектов'):'')+(homes190[g.rank]?do190(homes190[g.rank][0]+' · '+rub(homes190[g.rank][1]),'home'):'')+
  (g.trip?p('В поездке ещё '+(g.trip.end-now())+' с'):g.event||G.trip110||G.creator180?.film?p('Сначала заверши текущее событие или поездку.'):!self110()?enter190('Передать клиники команде','status171'):travelList190.map(([name,c,h],i)=>do190(name+' · '+rub(c),'trip',i)+p(h)).join(''))+p('Поездки на 2 смены оплачиваются из личных денег.'))+enter190('Пульт владельца','')+enter190('Хобби и имущество','me181')+enter190('Общие поездки сети','trips')+back
@@ -590,7 +591,7 @@ function panorama190(g,t,x){
  }else{if(has(10))bike110();if(G.assistant110)human(5,410,799,302);caption190('ЛИЧНЫЙ СЧЁТ   /   '+short181(g.wallet)+' РУБ.',768,867,1180,35,a)}
  ribbon190(['ХОЛДИНГ','КАРТА','СТУДИЯ','ВИКТОР'])
 }
-function paint190(x,t){
+function paint190(x,t){if(x==='ind20')return paint20(t);
  let g=corp190()
  if(x==='evil190')return tattooRoom190(g,t)
  if(x==='fr190'||x==='map190')return globe190(g,t)
@@ -607,7 +608,7 @@ function paint190(x,t){
  }
  ribbon190(['ХОЛДИНГ','КАРТА','СТУДИЯ','ВИКТОР'])
 }
-function tap190(x,y){
+function tap190(x,y){if(page()==='ind20')return tap20(x,y);
  let p=page(),i=Math.floor((x-40)/366),globe=['map190','fr190'].includes(p)
  if(y>=913&&i>=0&&i<4){
  let k=(p==='evil190'?['ink160','show190','group190','life190']:globe?['fr190','tech190','map190','']:['group190','map190','evil190','life190'])[i]
@@ -672,7 +673,7 @@ function owner181(){
  card('Развитие сети',link('Управляющий города',1,'boss')+link('Новые клиники',3,'')+link('Стандарт лазеров',4,'fleet')+link('Партнёрства',4,'partners')+link('Академия',1,'school')+link('Войны за рынок',3,'war180'))
 }
 function cockpit181(){return B().tab===4&&(!page()||page()==='inbox181')}
-function short181(n){let m=Math.abs(n);return m>=1e9?(n/1e9).toFixed(2)+' млрд':m>=1e6?(n/1e6).toFixed(2)+' млн':m>=1e4?(n/1e3).toFixed(1)+' тыс.':String(Math.round(n))}
+function short181(n){if(Math.abs(n)>=1e12)return (n/1e12).toFixed(2)+' трлн';let m=Math.abs(n);return m>=1e9?(n/1e9).toFixed(2)+' млрд':m>=1e6?(n/1e6).toFixed(2)+' млн':m>=1e4?(n/1e3).toFixed(1)+' тыс.':String(Math.round(n))}
 function command181(){
  let a=inbox181(),bs=G.branches,alerts=a.list.filter(v=>v.live),list=alerts.concat(a.list.filter(v=>!v.live&&!v.closed)),start=Math.min(a.page,Math.floor((bs.length-1)/5))*5
  let mint='#6de7d3',pink='#ff829f',grey='#b2bdd6'
@@ -791,19 +792,8 @@ function demand181(p,j){
  let d=brand181()
  return Math.ceil([0,0,3,5,7][j]*(j===4?exports181[d.region||0][3]:1)*p.hit*(1+d.plant*.24)*(d.promo>now()?2:1)*(G.creator180?.buzz>now()?2:1)*(d.exclusive>now()?1.6:1)*(1+Math.min(.5,d.wins*.05)))
 }
-function need181(p){let n=0;for(let j=2;j<=brand181().route;j++)n+=demand181(p,j);return Math.max(0,n-p.stock)}
-function direct181(){
- let d=brand181()
- if(!d.auto||!d.boss||d.route<2)return
- let before=d.spent
- if(d.ads&&(!d.miss||d.last<cap181()*.4)&&d.plant&&d.goods.length>=6&&room181()>120000)launch181('promo',30000*(d.route-1),true)
- let list=d.goods.slice().sort((a,b)=>b.hit-a.hit||a.stock-b.stock)
- for(let p of list){
- let n=Math.min(need181(p),cap181()-d.used,Math.floor(room181()/cost181(p.id)))
- if(n>0)batch181(p.id,n,true)
- }
- if(d.spent>before)log181('Директор · производство и промо −'+rub(d.spent-before))
-}
+function need181(p){let n=0;for(let j=2;j<=brand181().route;j++)n+=demand181(p,j);return Math.max(0,n*(brand181().boss&&brand181().auto?2:1)+(p.id<2?Math.max(6,4*G.branches.length):0)-p.stock)}
+function direct181(){dp20()}
 function dispatch181(){
  let d=brand181(),b=G.branches[0],sold=0,lost=0
  for(let j=2;j<=d.route;j++){
@@ -835,7 +825,7 @@ function tick181(){
  let i=d.goods.length,p=make181(i);p.hit=chance(.22)?3:chance(.4)?1.5:1;d.goods.push(p);delete d.test;log181(names181[i]+' · спрос ×'+p.hit);notice(d.history[0])
  }
  
- if(G.time%15===1||G.time===99)direct181()
+ if(G.time%15===1||G.time===99)dp20()
  if(G.time===100){dispatch181();d.used=0;d.spent=0}
 }
 function race181(){
@@ -910,7 +900,7 @@ function dept181(){
  (r?line('DP / Rival Lab',r.score+' / '+r.enemy)+line('Осталось смен',r.left)+bar(r.score,Math.max(1,r.enemy)):d.exclusive>now()?line('Эксклюзив',d.exclusive-now()+' с'):d.route>=2?btn('Вызов · соперник ≈ '+pace181()+' шт./смену','race181()','buy'):p('Открой маркетплейсы'))+p(d.result||'')+act181('promo')+(d.promo>now()?line('Реклама ×2',d.promo-now()+' с'):'')+link('Успешное шоу · спрос ×2',4,'show180'))+
  region181()+card('Дистрибуция',act181('route')||p(d.route===4?'Все рынки открыты':'Следующий канал при '+(d.route===2?6:12)+' продуктах. Открой лабораторию.') )+
  d.routes.map((a,j)=>card(channels181[j]+(j>d.route?' · закрыто':''),line('Продано, шт.',a.sold)+line('Выручка',rub(a.gross))+line('Маржа',rub(a.profit))+p(['Продажи после разового визита','Каждый третий покупатель через две смены','Комиссия 20% и 180 ₽ за шт.','Цена −35%, комиссия 4% и 90 ₽','Цена +35%, комиссия 19% и 480 ₽'][j]))).join('')
- if(x==='chief181')return head+card('Директор бренда',p('12 000 ₽ за смену после найма. Каждые 15 с проверяет остатки, в приоритете хиты. Учитывает платежи и резерв сети. Новые рынки, формулы, стройка и контракты за тобой.')+
+ if(x==='chief181')return head+(d.boss?dpStatus20():'')+card('Директор бренда',p('12 000 ₽ за смену после найма. Каждые 15 с проверяет остатки, в приоритете хиты. Учитывает платежи и резерв сети. Для стройки, формул и рынков включи авторазвитие. Контракты заключаешь сам.')+
  (d.boss?btn('Автовыпуск · '+(d.auto?'вкл.':'выкл.'),"toggle181('auto')",d.auto?'on':'')+btn('Автопромо · '+(d.ads?'вкл.':'выкл.'),"toggle181('ads')",d.ads?'on':'')+p('Автопромо с заводом и 6 продуктами при свободном бюджете свыше 120 тыс. ₽. Требует автовыпуска.')+line('Потрачено',rub(d.spent))+line('Доступно с резервом',rub(room181()))+p('Общий лимит на производство и промо за смену')+'<div class="grid180">'+caps181.map((n,j)=>btn(rub(n),"toggle181('cap',"+j+")",d.cap===j?'on':'')).join('')+'</div>':act181('boss')))+card('Журнал',d.history.map(p).join('')||p('Пока нет действий'))
  let target=goals181[d.stars]||1e10
  return head+card('Следующий шаг',advice181().join('<br>'))+
@@ -1303,7 +1293,7 @@ function bayJob171(b,i,j,kind){
  let list=bays171(b,i),r=list[j],tag=r&&stationName171(r)
  if(kind==='add'&&j===list.length&&j>0&&j<3)return {t:(i===5?'CO₂':'Свет')+' · место '+(j+1),n:(i===5?650000:340000)*j,pad:4000,major:true,fn:()=>{(b.pods171??=[]).push({...room(i),bay171:j})}}
  if(!r||busy130(b,r))return
- if(kind==='upgrade'&&r.l<models(i).length)return {t:tag+' → '+models(i)[r.l],n:cost171(i,r.l),pad:0,major:true,fn:()=>{r.l++;r.wear=0;delete r.rescue130}}
+ if(kind==='upgrade'&&r.l<models(i).length)return {t:tag+' → '+models(i)[r.l],n:cost171(i,r.l),pad:0,major:true,fn:()=>{r.l++;delete r.etModel20;delete r.etFast;r.wear=0;delete r.rescue130}}
  if(kind==='ice'&&i===5&&!r.ice)return {t:tag+' · крио',n:46000,pad:0,fn:()=>r.ice=true}
  if(kind==='study'&&r.skill<3&&!r.study&&!(r.wear>=200))return {t:tag+' · обучение',n:Math.round(30000*(r.skill+1)*(1-.1*talent150(0))*(benefit150(1)?.5:1)),pad:0,fn:()=>{r.skill++;r.study=Math.max(2,(has(3)?2:G.role===0?5:10)-2*loc170(b,4))}}
 }
@@ -1321,7 +1311,7 @@ function bayPage171(b,i){
  (len<3?control(len,'add')+p('Врач и аппарат входят в цену. ФОТ +4 000 ₽ за смену.'):'')+
  stations.map((r,j)=>{
  let c=guest171(b,r),next=r.l<models(i).length?{...r,l:r.l+1}:null
- return card((j+1)+' · '+models(i)[r.l-1]+' · '+r.l+'/'+models(i).length,
+ return card((j+1)+' · '+(r.etModel20||models(i)[r.l-1])+' · '+r.l+'/'+models(i).length,
  line('Сейчас',c?c.name+' · '+(c.travel?'идёт':c.rem+' с'):r.off130?'ТО · '+r.off130+' с':r.study?'Учится · '+r.study+' с':r.wear>=200?'Подмена · '+r.rescue130+' с':'Свободно')+
  line('Чек / время',rub(price171(r))+' / '+duration(r)+' с')+line('Врач / сеансов',r.skill+'/3 · '+r.done)+line('До ТО',Math.max(0,200-(r.wear||0)))+bar(r.wear||0,200)+
  (next?p('Далее · '+models(i)[r.l]+' · '+rub(price171(next))+' / '+duration(next)+' с'):'')+
@@ -2971,7 +2961,7 @@ function servicePage130(b){
  let o=ops130(b)
  return link('Открыть академию',1,'school')+link('Стресс и обучение команды',1,'conflict')+wash130(b)+card('Сервис лазеров',p('ТО после 150 сеансов занимает 8 с. На 200-м аппарат останавливается. Ремонт стоит втрое дороже. Контракт позволяет управляющему заказать ТО в рамках лимита, оставляя резерв сети.')+line('Заказов ТО и ремонта',o.repairs)+(b.director?btn(o.contract?'✓ Авто-ТО · отключить':'Подключить авто-ТО',"buy130('to')",o.contract?'on':''):link('Нанять управляющего',1,'boss')))+devices171(b).map(r=>tech130(b,r)).join('')
 }
-function tick130(b){
+function tick130(b){teachTick20(b);
  let o=ops130(b)
  for(let r of devices171(b)){
  if(r.off130&&!--r.off130){if(r.task130==='Лекция')graduate130(b);delete r.task130}
@@ -3061,7 +3051,7 @@ function lesson130(i,n){
  if(a.open||!labs110(b).some(z=>z.doc&&z.skill>=2)||!pay(b,250000,'Открытие Академии'))return
  a.open=true;keep130();return
  }
- if(!a.open||a.live||!r?.doc||!laser9(i)||r.skill<2||busy130(b,r)||r.wear>=150||![3,6].includes(n))return
+ if(!a.open||a.live||a.class20||!r?.doc||!laser9(i)||r.skill<2||busy130(b,r)||r.wear>=150||![3,6].includes(n))return
  let cost=12000+n*3000
  if(!spend130(b,cost,'Академия · набор и материалы'))return
  let seats=Math.min(n,Math.max(1,Math.floor((b.stars120??4)-1)+r.skill-1+(b.manager?1:0)))
@@ -3075,11 +3065,11 @@ function graduate130(b){
 }
 function academy130(b){
  let a=school130(b),g=a.live
- return '<div class="head120"><small>ET.LASER　/　АКАДЕМИЯ</small><h2>'+a.students+' выпускников</h2>Обучение внешних специалистов</div>'+
+ return campus20(b)+'<div class="head120"><small>ET.LASER　/　АКАДЕМИЯ</small><h2>'+a.students+' выпускников</h2>Обучение внешних специалистов</div>'+
  card('Отдельное направление',line('Группы',a.groups)+line('Поступления',rub(a.paid))+line('Набор и материалы',rub(a.cost))+line('До налогов и окладов',rub(a.paid-a.cost))+p('Открытие стоит 250 000 ₽ отдельно. Ученик платит '+rub(built151(4)?30000:15000)+' в общую кассу при выпуске. Набор зависит от рейтинга, навыка врача и наличия менеджера. На время занятий врач и кабинет недоступны для приёма.'))+
  (!a.open?(labs110(b).some(r=>r.doc&&r.skill>=2)?btn('Открыть · 250 000 ₽','lesson130(-1)','buy'):p('Подготовь врача лазерного кабинета до уровня 2.')+link('Выбрать врача',1,'')):
- g?card('Идёт занятие',line(titles[g.i],b.r[g.i].off130+' с')+line('Учеников',g.seats+' / '+g.n)+line('К выпуску',rub(g.amount))):
- labs110(b).map(r=>card(titles[r.i],!r.doc||r.skill<2?link('Нужен врач уровня 2',0,'r'+r.i):r.wear>=150?link('Сначала ТО',0,'service'):busy130(b,r)?p('Кабинет занят'):p('Ожидается до '+Math.min(6,Math.max(1,Math.floor((b.stars120??4)-1)+r.skill-1+(b.manager?1:0)))+' учеников')+btn('3 места · 42 с · 21 000 ₽','lesson130('+r.i+',3)')+btn('6 мест · 80 с · 30 000 ₽','lesson130('+r.i+',6)'))).join(''))
+ a.class20?p('Идёт занятие в отдельном классе'):g?card('Идёт занятие',line(titles[g.i],b.r[g.i].off130+' с')+line('Учеников',g.seats+' / '+g.n)+line('К выпуску',rub(g.amount))):
+ labs110(b).map(r=>card(titles[r.i],!r.doc||r.skill<2?link('Нужен врач уровня 2',0,'r'+r.i):r.wear>=150?link('Сначала ТО',0,'service'):busy130(b,r)?p('Врач занят. Набор откроется после освобождения или найми преподавателя.'):p('Ожидается до '+Math.min(6,Math.max(1,Math.floor((b.stars120??4)-1)+r.skill-1+(b.manager?1:0)))+' учеников')+btn('3 места · 42 с · 21 000 ₽','lesson130('+r.i+',3)')+btn('6 мест · 80 с · 30 000 ₽','lesson130('+r.i+',6)'))).join(''))
 }
 
 
@@ -4240,7 +4230,7 @@ if(!b.s.quest)b.s.quest=!b.manager||!b.r[7]?['Принять гостей','uniq
 let [title,field,goal,n]=b.s.quest;return [title,b.s[field]||0,goal,n]}
 function reward(){let b=B(),[title,n,target,value]=challenge(b);if(n>=target&&b.claimed!==G.day){b.claimed=G.day;money(b,value,'★ Награда за смену',true);G.bonus=(G.bonus||0)+value;G.xp+=3;record(b,title+' · премия '+rub(value));ding()}}
 function tick(){rollover150();G.time++;for(let b of G.branches)step(b)
-battleTick140();ownerTick110();resolveStar();tick181();industry190();if(G.time>=SHIFT){if(elapsed8()>=300)closeRound();for(let b of G.branches){let s=b.s;s.payroll=payroll(b);s.rent=rent(b);s.tax=tax(b);s.debt=debt(b)
+battleTick140();ownerTick110();resolveStar();tick181();industry190();tick20();if(G.time>=SHIFT){if(elapsed8()>=300)closeRound();for(let b of G.branches){let s=b.s;s.payroll=payroll(b);s.rent=rent(b);s.tax=tax(b);s.debt=debt(b)
 for(let [n,t] of [[s.aiFee,'ИИ-агенты'],[s.payroll,'ФОТ'],[s.rent,'Аренда и сеть'],[s.tax,'Налог 6%'],[s.debt,'Кредит']])if(n)money(b,-n,t)
 b.loans=b.loans.filter(l=>G.day<l.first||--l.n);s.profit=s.earned-s.aiFee-(s.misc||0)-s.payroll-s.rent-s.tax-s.fees-s.ad;if(s.unique>=5&&!s.lost)points150(2);settle170(b,s);bill160(b);streak131(b,s);close120(b,s);end140(b,s);close151(b);b.last=s;b.s=stats();b.used=0}
 close181();corp190().book=ledger190();G.pace.push(free()-(G.bonus||0)-(G.previous??(G.v?4740000:10000)));G.previous=free();G.bonus=0;G.pace=G.pace.slice(-3);G.change=0;G.day++;G.time=0;milestones170();for(let i=0;i<7;i++)decide140(i);for(let b of G.branches)auto131(b)}
@@ -4258,12 +4248,12 @@ function notice(t){$('toast').textContent=t;$('toast').style.opacity=1;clearTime
 function floatCash(n){$('plus').textContent='+'+rub(n);$('plus').style.opacity=1;clearTimeout(pm);pm=setTimeout(()=>$('plus').style.opacity=0,1600)}
 function speedUp(){speed=speed===1?2:speed===2?5:demo160()&&speed===5?10:1;$('speed').textContent=speed+'×'}
 function pauseGame(){paused=!paused;$('pause').textContent=paused?'▶':'Ⅱ'}
-const key=i=>'et190flat-'+i
+const key=i=>'et200flat-'+i
 function save(){try{localStorage.setItem(key(G.slot160??G.v),JSON.stringify({...G,stamp170:Date.now(),paused170:paused}))}catch(e){notice('Сохранение недоступно в браузере')}}
-function read(i){try{return JSON.parse(localStorage.getItem(key(i))||localStorage.getItem('et181flat-'+i)||localStorage.getItem('et180flat-'+i)||localStorage.getItem('et171flat-'+i)||localStorage.getItem('et170flat-'+i)||localStorage.getItem('et161flat-'+i)||localStorage.getItem('et160flat-'+i)||localStorage.getItem('et150flat-'+i)||localStorage.getItem('et141flat-'+i)||localStorage.getItem('et140flat-'+i)||localStorage.getItem('et131flat-'+i)||localStorage.getItem('et130flat-'+i)||localStorage.getItem('et110flat-'+i))}catch{return null}}
-function menu(){loading=true;$('setup').hidden=false;$('slots').innerHTML=[5,0,4,1,2,3].map(i=>{let g=read(i);return btn((i===5?'Истоки · EVIL TATTOO ×10':i===4?'Захват Москвы ×10':i===3?'Демо с нуля ×10':i===2?'Собственник ×10':i?'Сеть ×10':'Кампания ×5')+' →<small>'+(g?'Продолжить · смена '+g.day+' · '+rub(g.cash):i===5?'ET.GROUP · 50 млн ₽ · студия и Академия':i===4?'Beauty Empire · 80 млн ₽':i===3?'Тестовый слот · ускорение до ×10':i===2?'14 млн ₽ · тест флагмана и отпуска':i?'Москва + Петербург · первый Platinum':'0 ₽ · Рита и один Q-Switch')+'</small>','loadGame('+i+')',i?'':'buy')+(g?btn('Сбросить этот слот','resetSlot('+i+')','reset8'):'')}).join('')}
+function read(i){try{return JSON.parse(localStorage.getItem(key(i))||localStorage.getItem('et190flat-'+i)||localStorage.getItem('et181flat-'+i)||localStorage.getItem('et180flat-'+i)||localStorage.getItem('et171flat-'+i)||localStorage.getItem('et170flat-'+i)||localStorage.getItem('et161flat-'+i)||localStorage.getItem('et160flat-'+i)||localStorage.getItem('et150flat-'+i)||localStorage.getItem('et141flat-'+i)||localStorage.getItem('et140flat-'+i)||localStorage.getItem('et131flat-'+i)||localStorage.getItem('et130flat-'+i)||localStorage.getItem('et110flat-'+i))}catch{return null}}
+function menu(){loading=true;$('setup').hidden=false;$('slots').innerHTML=[6,0,5,4,1,2,3].map(i=>{let g=read(i);return btn((i===6?'Завод · Industrial ×10':i===5?'Истоки · EVIL TATTOO ×10':i===4?'Захват Москвы ×10':i===3?'Демо с нуля ×10':i===2?'Собственник ×10':i?'Сеть ×10':'Кампания ×5')+' →<small>'+(g?'Продолжить · смена '+g.day+' · '+rub(g.cash):i===6?'150 млн ₽ · тест завода и инвестиций':i===5?'ET.GROUP · 50 млн ₽ · студия и Академия':i===4?'Beauty Empire · 80 млн ₽':i===3?'Тестовый слот · ускорение до ×10':i===2?'14 млн ₽ · тест флагмана и отпуска':i?'Москва + Петербург · первый Platinum':'0 ₽ · Рита и один Q-Switch')+'</small>','loadGame('+i+')',i?'':'buy')+(g?btn('Сбросить этот слот','resetSlot('+i+')','reset8'):'')}).join('')}
 function resetSlot(i){if(confirm('Стереть прогресс только этого режима?'))loadGame(i,true)}
-function loadGame(i,newGame=false){leaf100=0;fraction=0;speed=1;$('speed').textContent="1×";clearTimeout(tm);clearTimeout(pm);$('toast').style.opacity=0;$('plus').style.opacity=0;let slot=i,g=!newGame&&read(i);if(i===3)i=0;if(i===4||i===5)i=2;route140(g);if(g)G=g;else{start(i);G.world140=true}G.slot160=slot;if(g&&!g.version171){G.old171=true;if(G.event!=null){G.event=null;G.nextEvent=G.day+1}}G.version171=true;init170(g,slot);init190(slot,g);G.since160??=now();rollover150();skin141();loading=false;$('setup').hidden=true;paused=false;$('pause').textContent='Ⅱ';$('side').hidden=false;dirty=true;render();save()}
+function loadGame(i,newGame=false){leaf100=0;fraction=0;speed=1;$('speed').textContent="1×";clearTimeout(tm);clearTimeout(pm);$('toast').style.opacity=0;$('plus').style.opacity=0;let slot=i,g=!newGame&&read(i);if(i===3)i=0;if(i===4||i===5||i===6)i=2;route140(g);if(g)G=g;else{start(i);G.world140=true}G.slot160=slot;if(g&&!g.version171){G.old171=true;if(G.event!=null){G.event=null;G.nextEvent=G.day+1}}G.version171=true;init170(g,slot);init190(slot,g);G.since160??=now();rollover150();skin141();loading=false;$('setup').hidden=true;paused=false;$('pause').textContent='Ⅱ';$('side').hidden=false;dirty=true;render();save()}
 const page=()=>B().path[B().tab]||'',idx=()=>B().tab+page(),remember=()=>B().scroll[idx()]=$('panel').scrollTop
 function go(t,p){remember();let b=B();if(t===0&&b.flag110&&/^r[0-9]+$/.test(p||''))b.floor110=Number(+p.slice(1)>=10);b.stack??={};let h=b.stack[t]??=[];if(p!==undefined){if(!p)b.stack[t]=[];else if(b.tab===t&&page()&&page()!==p)h.push(page());else if(b.tab!==t)b.stack[t]=[];b.path[t]=p}b.tab=t;$('side').hidden=false;dirty=true;render()}
 function goBack(){let b=B();if(!b.stack?.[b.tab]?.length&&["ads","price","sales","cash","reviews"].includes(page()))return jump120(0);remember();b.path[b.tab]=b.stack?.[b.tab]?.pop()||"";dirty=true;render()}
@@ -4298,7 +4288,7 @@ case 'sales':case 'manager':b[k]++;break
 case 'study':r.study=Math.max(2,(has(3)?2:G.role===0?5:10)-2*loc170(b,4));r.skill++;break
 case 'ice':r.ice=true;break
 case 'loan':b.loans.push({n:6,pay:pad,first:G.day+1})
-case 'upgrade':if(k==='upgrade'&&active(4))G.effect=null;r.l++;if(laser9(i))r.grade170=grade170();r.wear=0;delete r.rescue130;break
+case 'upgrade':if(k==='upgrade'&&active(4))G.effect=null;r.l++;delete r.etModel20;delete r.etFast;if(laser9(i))r.grade170=grade170();r.wear=0;delete r.rescue130;break
 case 'beam':G.beam++;break
 case 'item':G.items.push(i);if(i===4)G.beam++;break
 case 'city':let a=branch(i,false);a.auto=true;a.r[0].doc=true;G.branches.push(a);arrive(a);break
@@ -4319,7 +4309,7 @@ if(unlock(a[0],a[1]))return guide160(b);let {t,n,pad}=offer(b,a[0],a[1]);if(a[0]
 function manual(id){let b=B(),c=b.q.find(c=>c.id===id);if(!c||c.at<0||c.travel||(!c.pay&&(b.r[c.at].doc||c.manual>=3)))return;if(c.pay){c.pay=false;treat(b,c,b.r[c.at]);ding()}else{c.manual++;if(c.manual===3)c.rem=2;ding()}}
 function roomPanel(b,i){if(isBay171(i)&&b.r[i])return bayPage171(b,i);if(i>=9&&!b.r[i])return flagPanel110(b);let r=b.r[i],c=b.q.find(c=>c.at===i)
 if(!r&&unlock('build',i))return card(titles[i],p(unlock('build',i))+link('Посмотреть главы',3,'road'));if(!r)return card(titles[i],p(['Дополнительное место для удаления.','Отдельный маршрут после удаления. Менеджеры и обучение врача повышают спрос.','Свет после процедуры · 2 500 ₽.','Здесь менеджеры продают программы.','VIP-программа · 100 000 ₽ за два визита.'][Math.max(0,i-4)])+p('Включены аппарат и специалист.')+shop('build',i))
-return tech130(b,r)+(laser9(i)?modPanel170(r):'')+(c&&!c.travel&&laser9(i)&&(c.pay||!r.doc)?btn(c.pay?'Забрать ₽':'✦ Взять луч · '+c.name,'open95('+c.id+')','buy')+p(bio95(c)):'')+(i===7?card('Консультации',p('40% первичных идут сюда. Остальные и повторные сразу к врачу.')+line('Занято мест',b.q.filter(c=>c.at===7).length+' / '+(b.second?2:1)))+roleShop(b,'second'):'')+card(models(i)[r.l-1]+' · ур. '+r.l,(laser9(i)?line('Разовый чек',rub(ticket120(b,r))):'')+line('Сеанс',duration(r)+' с')+line('Проведено',r.done)+p(c?c.name+' · '+(c.travel?'идёт':c.pay?'оплата':c.rem+' с'):(r.study?'Учится '+r.study+' с':'Свободно'))+(r.doc?p('Квалификация '+r.skill+'/3 · −1 с за уровень'+(laser9(i)||i===5?' и чаще CO₂':''))+(r.skill<3&&!r.study?shop('study',i):''):shop('doc')))+
+return tech130(b,r)+(laser9(i)?modPanel170(r):'')+(c&&!c.travel&&laser9(i)&&(c.pay||!r.doc)?btn(c.pay?'Забрать ₽':'✦ Взять луч · '+c.name,'open95('+c.id+')','buy')+p(bio95(c)):'')+(i===7?card('Консультации',p('40% первичных идут сюда. Остальные и повторные сразу к врачу.')+line('Занято мест',b.q.filter(c=>c.at===7).length+' / '+(b.second?2:1)))+roleShop(b,'second'):'')+card((r.etModel20||models(i)[r.l-1])+' · ур. '+r.l,(laser9(i)?line('Разовый чек',rub(ticket120(b,r))):'')+line('Сеанс',duration(r)+' с')+line('Проведено',r.done)+p(c?c.name+' · '+(c.travel?'идёт':c.pay?'оплата':c.rem+' с'):(r.study?'Учится '+r.study+' с':'Свободно'))+(r.doc?p('Квалификация '+r.skill+'/3 · −1 с за уровень'+(laser9(i)||i===5?' и чаще CO₂':''))+(r.skill<3&&!r.study?shop('study',i):''):shop('doc')))+
 (r.l<models(i).length?card('Сдать старый · '+rub(trade(i,r.l)),p('Скидка учтена. Время → '+duration({...r,l:r.l+1})+' с'+(laser9(i)?' · чек → '+rub(ticket120(b,{...r,l:r.l+1})):i===5?' · чек +1 500 ₽':''))+shop('upgrade',i)+p('Кредит со следующей смены · 6 платежей по '+rub(offer(b,'loan',i).pad))+shop('loan',i)):'')+((laser9(i)||i===5)&&!r.ice?card('Крио',p('−2 с на визит. Для удаления +0,2 к прогрессу тату.')+shop('ice',i)):'')+link('Все кабинеты',0)}
 function boss(b){if(full140(b))return board140(b)+manual181(b);let [t,reason]=plan(b);return manual181(b)+park151(b)+link('Руководители зон',1,'leaders')+advise(b)+(b.director?btn(b.delegate?'✓ Устранять очереди автоматически':'Авторазвитие по нагрузке',b.delegate?'B().delegate=false':'delegate71()'):'')+card('Управляющий · '+dirs[b.i],'<div class="portrait" style="background-position:33% 0"></div>'+p('8 000 ₽ за смену. Без кредитов и трат из резерва.')+'<br style="clear:both">'+(!b.director?shop('director'):btn('Включить полную автономию','mode140(3)','buy')+p('Старт 500 тыс. ₽ за смену. При росте до 5 млн. Цель 20% маржи. Флагман и парк до XV.')+choice(modes,b.mode,'mode')+p('Баланс оставляет 100 000 ₽. Расширение строит все пять лазерных.')+line('Лимит за смену',rub(base151(b)))+line('С переносом',rub(b.limit))+choice(['50т','150т','500т','3м','5м'].slice(0,capCount170()),[50000,150000,500000,3000000,5000000].indexOf(base151(b)),'limit')+line('Потрачено',rub(b.used))+'<br><b>'+t+'</b>'+p(reason||'')+p('Проверка каждые '+(G.role===2?10:20)+' с')+b.history.map(p).join('')))}
 function mode(i){mode151(i)}function limit(i){limit151(i)}function focusSales(i){B().focus=i}
@@ -4367,6 +4357,281 @@ window.addEventListener('pagehide',()=>{if(!loading)save()})
 let holding71=false
 document.addEventListener('pointerdown',e=>{holding71=!!e.target.closest?.('button')})
 for(let ev of ['pointerup','pointercancel'])document.addEventListener(ev,()=>holding71=false)
+const series20=['Нано • VANTA','Пико • KITE','CO₂ • EMBER','Эпиляция • SILK','Сосуды • VEIN','Омоложение • LUMA','Свет • HALO']
+const hues20=['#bcfa4b','#52ebee','#ff7964','#fe76b9','#b991ff','#ffda7c','#6dbaff']
+const firms20=[['KORVEX','Корея',800e6,'Сборка быстрее на 5 с'],['SYNORIS','Израиль',2e9,'Себестоимость −10 п.п.'],['NOVALUME','Италия',5e9,'Спрос +50%'],['AETHERION','Германия',15e9,'Контракты +20%'],['LUMETRON','США',50e9,'Сервис ×2']]
+const people20=[['Ян • инженер','Сборка −6 с',750000,15000],['Соня • продажи','Поставки +12%',1e6,22000],['Лев • учёный','Исследования −35%',2e6,34000],['Юна • экспорт','Зарубежный спрос ×2',4e6,45000],['Эва • легенда','Себестоимость −12 п.п.',9e6,90000]]
+const funds20=[['Вклад',100000,.004,0],['Индекс акций',250000,.002,.055],['Крипта',100000,0,.19],['Арендная квартира',5e6,.008,.012],['Бизнес-центр',50e6,.012,.02]]
+const price20=[500000,1200000,2700000,5400000,10e6,18e6,32e6,55e6,90e6,150e6]
+const budgets20=[5e6,25e6,100e6,500e6,5e9,50e9]
+const new7=()=>Array(7).fill(0)
+function ind20(){return G.ind20??={f:0,tab:0,tier:[1,0,0,0,0,0,0],stock:Array(70).fill(0),team:[],buys:[],enabled:false,flags:[true,true,true,true,true],budget:1,used:0,hq:0,sold:0,sales:0,orders:new7(),last:-1,lab:[0,0,0],fund:funds20.map(()=>({units:0,price:10000,basis:0,paid:0,real:0})),reinvest:false,income:0,chart:[],log:[]}}
+const fmt20=n=>short181(n)+' ₽', has20=i=>ind20().team.includes(i), owns20=i=>ind20().buys.includes(i)
+function model20(id){
+ let a=ind20(),f=Math.floor(id/10),l=id%10+1,price=Math.round(price20[l-1]*(1+f*.08))
+ return {id,f,l,name:series20[f].split(' • ')[1]+' '+String(l).padStart(2,'0'),cost:Math.round(price*(.58-.02*a.lab[0]-.1*owns20(1)-.12*has20(4))),price:Math.round(price*(1+.12*has20(1)+.2*owns20(3)+.04*a.lab[1]))}
+}
+function valuation20(){let a=ind20();return Math.max(0,G.cash)+a.sales*2+sum(a.buys.map(i=>firms20[i][2]))+G.branches.length*5e6}
+function market20(){let a=ind20();return Math.min(99,Math.floor(60*a.sales/(a.sales+70e9)+a.buys.length*8))}
+function wage20(){let a=ind20();return (a.ceo?45000:0)+sum(a.team.map(i=>people20[i][3]))}
+function liquid20(){return Math.max(0,Math.floor(free()-guard170()-sum(G.branches.map(z=>fixed(z)+reserve(z)))-wage20()-12000))}
+function room20(){let a=ind20();return Math.min(liquid20(),Math.max(0,budgets20[a.budget]-a.used))}
+function pay20(n,t,auto){
+ let a=ind20()
+ if(auto){if(n>room20()){a.why='Лимит или резерв · нужно '+fmt20(n);return false}a.used+=n;transfer190(4,-n,t);return true}
+ return charge190(4,n,t)
+}
+function record20(t){let a=ind20();a.log.unshift('Д'+G.day+' · '+t);a.log.length=Math.min(6,a.log.length)}
+function demand20(){
+ let a=ind20();if(a.last===G.day)return
+ a.last=G.day;a.hot=(G.day*3+4)%7
+ a.orders=new7().map((_,f)=>Math.ceil((f===a.hot?5:1)*(1+a.hq*1.6)*(owns20(2)?1.5:1)*(has20(3)&&f>=3?2:1)))
+}
+function research20(f,auto){
+ let a=ind20(),l=a.tier[f]
+ if(a.study||l>=10)return
+ let n=price20[l]*(f?2:1)
+ if(!pay20(n,'Патент '+model20(f*10+l).name,auto))return
+ a.study={f,l,end:now()+Math.ceil((45+25*l)*(has20(2)?.65:1)*(1-.08*a.lab[2]))}
+}
+function build20(id,auto){
+ let a=ind20(),m=model20(id);if(a.job||a.tier[m.f]<m.l)return
+ let n=Math.min(1+a.hq**2,Math.max(1,a.orders[m.f]-a.stock[id]),Math.floor((auto?room20():free())/m.cost))
+ if(n<1){if(auto)a.why='Лимит или резерв · нужно '+fmt20(m.cost);else notice('Нужно '+fmt20(m.cost));return}
+ if(!pay20(m.cost*n,'Партия '+m.name+' ×'+n,auto))return
+ a.job={id,n,end:now()+Math.max(7,32-a.hq*2-6*has20(0)-5*owns20(0))}
+}
+function sell20(id){
+ let a=ind20(),m=model20(id),n=Math.min(a.stock[id],a.orders[m.f])
+ if(!n)return
+ a.stock[id]-=n;a.orders[m.f]-=n;a.sold+=n;a.sales+=n*m.price
+ transfer190(4,n*m.price,m.name+' ×'+n,true);record20(m.name+' ×'+n+' +'+fmt20(n*m.price))
+}
+function place20(id){
+ let a=ind20(),m=model20(id)
+ if(!a.stock[id]||![0,1,2,6].includes(m.f))return false
+ for(let b of G.branches)for(let r of devices171(b)){
+ if((m.f<2?laser9(r.i):r.i===(m.f===2?5:6))&&!busy130(b,r)){
+ let level=Math.min(m.f===2?10:m.f===6?7:15,Math.ceil(m.l*(m.f<2?1.5:m.f===6?.7:1)))
+ if(level<=r.l)continue
+ r.l=level;r.wear=0;r.etFast=true;r.etModel20=m.name;a.stock[id]--;record20(cities[b.i]+' ← '+m.name);return true
+ }}
+ return false
+}
+function auto20(){
+ let a=ind20();if(!a.enabled||!a.ceo)return
+ a.why='В работе'
+ let ids=a.tier.flatMap((l,f)=>l?[f*10+l-1]:[])
+ ids=[...new Set(ids)].sort((x,y)=>a.orders[Math.floor(y/10)]-a.orders[Math.floor(x/10)]||y%10-x%10)
+ if(a.flags[3]&&(!a.flags[1]||a.sold>0))for(let id of ids)if(place20(id))break
+ if(a.flags[1])for(let i=69;i>=0;i--)if(a.stock[i])sell20(i)
+ if(a.flags[0]&&!a.job){
+ let next=ids.filter(id=>a.orders[Math.floor(id/10)]>a.stock[id])
+ let id=next.find(i=>model20(i).cost<=room20())??next[0]
+ if(id!=null)build20(id,true);else a.why='План закрыт или склад заполнен'
+ }
+ if(a.flags[2]&&!a.study){
+ let f=a.tier.map((l,i)=>i).filter(i=>a.tier[i]<10).sort((x,y)=>a.tier[x]-a.tier[y]||x-y)[0]
+ if(f!=null)research20(f,true)
+ }
+ if(a.flags[4]&&a.hq<5&&a.sold>=10*(a.hq+1)&&room20()>=hqCost20()*1.5)expand20(true)
+}
+function hqCost20(){return 4e6*5**ind20().hq}
+function expand20(auto){let a=ind20();if(a.hq<5&&pay20(hqCost20(),'Расширение завода',auto))a.hq++}
+function tick20(){
+ let a=ind20();demand20()
+ if(a.study&&a.study.end<=now()){let {f,l}=a.study;delete a.study;a.tier[f]=Math.max(a.tier[f],l+1);let m=model20(10*f+l);record20('Патент '+m.name);if(!a.enabled)notice('Готова модель '+m.name)}
+ if(a.job&&a.job.end<=now()){let {id,n}=a.job;delete a.job;a.stock[id]+=n;record20('Склад +'+n+' '+model20(id).name)}
+ if(G.time%5===1)auto20()
+ if(G.time===96&&a.enabled&&a.why?.startsWith('Лимит')&&G.day>=(a.alert||0)){
+ a.alert=G.day+5;push181('factory20',-1,'Завод · '+a.why,4,'ind20')
+ }
+ if(G.time===100){
+ if(a.sold)transfer190(4,Math.min(500e6,a.sold*2500)*(owns20(4)?2:1),'Сервис парка',true)
+ if(wage20())transfer190(4,-wage20(),'Промышленная команда')
+ a.used=0;settle20()
+ if(!a.win&&market20()>=80&&valuation20()>=1e12){a.win=true;G.xp+=10000;news190(4,'Мировой лидер · +10 000 XP','ind20')}
+ }
+}
+function amount20(z){return Math.round(z.price*z.units)}
+function wallet20(){return sum(ind20().fund.map(amount20))}
+function invest20(i,k){
+ let a=ind20(),z=a.fund[i],g=corp190(),n=funds20[i][1]
+ if(k>0){
+ if(g.wallet<n*k)return notice('В личном кошельке не хватает '+fmt20(n*k-g.wallet))
+ z.units+=n*k/z.price;z.basis+=n*k;g.wallet-=n*k
+ }else if(z.units){
+ let v=amount20(z);g.wallet+=v;z.real+=v-z.basis;z.units=z.basis=0
+ }ding()
+}
+function settle20(){
+ let a=ind20(),g=corp190(),inc=0
+ a.fund.forEach((z,i)=>{
+ let [,lot,rate,risk]=funds20[i],v=amount20(z),n=Math.floor(v*rate)
+ z.paid+=n;inc+=n
+ if(a.reinvest){z.units+=n/z.price;z.basis+=n}else g.wallet+=n
+ z.move=(Math.random()*2-1)*risk;z.price=Math.max(1,z.price*(1+z.move))
+ })
+ a.income=inc;a.chart.push(wallet20());a.chart=a.chart.slice(-24)
+}
+
+function dp20(){
+ let d=brand181();if(!d.auto||!d.boss)return
+ let before=d.spent
+ function fill(){
+ for(let z of d.goods.slice().sort((x,y)=>y.hit-x.hit||x.stock-y.stock)){
+ let n=Math.min(need181(z),cap181()-d.used,Math.floor(room181()/cost181(z.id)))
+ if(n>0)batch181(z.id,n,true)
+ }}
+ function order(k){let o=deal181(k);if(o&&room181()>=o[1]){launch181(k,o[1],true);return true}}
+ fill()
+ if(d.grow20&&G.time===1){
+ if(!d.lab)order('lab')
+ else if((d.miss||d.used>=cap181()*.8)&&deal181('plant'))order('plant')
+ else if(!order('route'))order('new')
+ fill()
+ }
+ if(d.ads&&d.plant&&d.goods.length>=6&&room181()>120000&&d.route>=2&&!d.miss&&d.used<cap181()*.5&&room181()>sum(d.goods.map(z=>cost181(z.id)*z.stock))+90000){order('promo');fill()}
+ if(d.spent>before)log181('Директор · расходы −'+rub(d.spent-before))
+}
+function dpStatus20(){
+ let d=brand181(),n=sum(d.goods.map(need181)),z=d.goods.find(y=>need181(y))
+ return card('План склада',p(!d.auto?'Автовыпуск выключен':!n?'План выполнен':d.used>=cap181()?'Мощность исчерпана':room181()<cost181(z.id)?'Лимит или резерв · не хватает '+fmt20(cost181(z.id)-room181()):'До проверки ≤ 15 с')+line('Осталось произвести',n+' шт.')+line('Недопоставки за смену',d.miss||0)+p('Цель — две смены внешнего спроса плюс запас крема и SPF для клиник. Отгрузка в конце смены.')+btn('Авторазвитие · '+(d.grow20?'ВКЛ':'ВЫКЛ'),'brand181().grow20=!brand181().grow20',d.grow20?'on':'')+p('В начале смены в пределах лимита директор может открыть лабораторию, новый канал, заказать тест или расширить завод.')+(d.auto?btn('Выполнить план сейчас','dp20()','buy'):'')+link('Продукты',4,'lab181'))
+}
+function teach20(k){
+ let b=B(),a=school130(b);if(!a.open)return
+ if(k===0&&!a.tutor&&charge190(5,350000,'Штатный преподаватель')){a.tutor=true;a.auto=true}
+ if(a.tutor&&k===1)a.auto=!a.auto
+ if(k===2&&a.tutor&&!a.live&&!a.class20)class20(b,false)
+}
+function class20(b,auto){
+ let a=school130(b);if(auto&&liquid20()<40000)return
+ if(!spend130(b,30000,'Академия · учебный класс'))return
+ a.cost+=30000;a.class20={end:now()+80,amount:6*(built151(4)?30000:15000)}
+}
+function teachTick20(b){
+ let a=school130(b)
+ if(a.live&&(!b.r[a.live.i]?.off130||b.r[a.live.i].task130!=='Лекция'))graduate130(b)
+ if(!a.tutor)return
+ if(a.class20&&a.class20.end<=now()){a.live={seats:6,n:6,amount:a.class20.amount};delete a.class20;graduate130(b);notice('Академия · выпуск 6 специалистов')}
+ if(G.time===100){transfer190(5,-10000,'Оклад преподавателя');a.cost+=10000}
+ if(a.auto&&!a.class20&&!a.live&&G.time%5===1)class20(b,true)
+}
+function campus20(b){
+ let a=school130(b),g=corp190()
+ return card('ET.ACADEMY · '+cities[b.i],line('Выпущено в сети',grads190()+g.schools)+line('Доступно франшизе',grads190())+line('Сертификаты и события',g.trained+' всего')+(g.course?p('Сертификация партнёров · '+(g.course-now())+' с'):'')+link('Франшиза',4,'fr190'))+
+ (a.open?card('Свой учебный класс',p('6 учеников за 80 с. Набор 30 тыс. ₽, оклад 10 тыс. ₽ за смену. Кабинеты клиники свободны.')+(!a.tutor?btn('Нанять преподавателя · 350 тыс. ₽','teach20(0)','buy'):btn('Автонабор · '+(a.auto?'ВКЛ':'ВЫКЛ'),'teach20(1)',a.auto?'on':'')+(a.class20?line('Выпуск через '+(a.class20.end-now())+' с',fmt20(a.class20.amount))+bar(80-a.class20.end+now(),80):a.live?p('Заканчивается группа врача'):a.auto&&liquid20()<40000?p('Резерв сети · нужно 40 тыс. ₽ свободных'):btn('Запустить группу · 30 тыс. ₽','teach20(2)')))):'')
+}
+const sections20=['Штаб','Модели','Наука','Команда','Поглощения','Портфель']
+const act20=(name,k,i=0,on=false)=>btn(name,"do20('"+k+"',"+i+")",on?'buy':'')
+function do20(k,i){
+ let a=ind20(),g=corp190()
+ switch(k){
+ case 'tab':a.tab=i;$('panel').scrollTop=0;break
+ case 'line':a.f=i;break
+ case 'build':build20(i,false);break
+ case 'sell':sell20(i);break
+ case 'install':if(!place20(i))notice('Нет свободного кабинета с более слабой моделью');break
+ case 'study':research20(i,false);break
+ case 'lab':if(a.lab[i]<5&&charge190(4,1e6*4**a.lab[i],'Наука'))a.lab[i]++;break
+ case 'expand':expand20(false);break
+ case 'chief':if(!a.ceo){if(!charge190(4,1500000,'Директор завода'))return;a.ceo=true}a.enabled=!a.enabled;if(a.enabled)auto20();break
+ case 'flag':a.flags[i]=!a.flags[i];break
+ case 'cap':a.budget=i;break
+ case 'hire':if(!has20(i)&&charge190(4,people20[i][2],'Контракт '+people20[i][0]))a.team.push(i);break
+ case 'buy':if(!owns20(i)&&a.sold>=10*(i+1)&&charge190(4,firms20[i][2],'Поглощение '+firms20[i][0])){a.buys.push(i);a.tier[i+2]=Math.max(3,a.tier[i+2]);if(a.study?.f===i+2&&a.study.l<3){let refund=price20[a.study.l]*2;a.study=null;transfer190(4,refund,'Компенсация патента')}record20('Куплена '+firms20[i][0])}break
+ case 're':a.reinvest=!a.reinvest;break
+ case 'draw':if(i>liquid20())return notice('Нельзя вывести резерв клиник');transfer190(9,-i,'В личный портфель');g.wallet+=i;break
+ }
+}
+function enter20(i){ind20().tab=i;open181(-1,4,'ind20')}
+function nav20(i,label){return btn(label,'enter20('+i+')','hot170')}
+function fundsPage20(){
+ let a=ind20(),g=corp190()
+ return card('Личный капитал',line('Кошелёк',rub(g.wallet))+line('Активы в портфеле',rub(wallet20()))+line('С имуществом и деньгами',rub(g.assets+g.wallet+wallet20()))+line('Выплаты за смену',rub(a.income))+p('Вывести из кассы в кошелёк. Доступно сверх резерва '+fmt20(liquid20()))+grid190([1e5,1e6,1e7,1e8].map(n=>act20(fmt20(n),'draw',n)).join(''))+act20(a.reinvest?'Доход → докупать активы':'Доход → в кошелёк','re',0,a.reinvest)+p('Нажми для переключения. Игровые ставки за смену. Цена меняется в конце смены. Продажа возвращает текущую стоимость в кошелёк.'))+
+ funds20.map(([name,lot,rate,risk],i)=>{
+ let z=a.fund[i],v=amount20(z)
+ return card(name,line('За смену',+(rate*100).toFixed(2)+'% выплат · цена ±'+(risk*100).toFixed(1)+'%')+line('Вложено / сейчас',fmt20(z.basis)+' / '+fmt20(v))+line('Получено выплат',fmt20(z.paid))+line('Итог с выплатами',fmt20(v-z.basis+z.real+z.paid))+grid190([1,10].map(n=>btn('Купить · '+fmt20(lot*n),'invest20('+i+','+n+')')).join(''))+(v?btn('Продать всё · '+fmt20(v),'invest20('+i+',-1)'):''))
+ }).join('')+enter190('Жизнь Виктора','life190')
+}
+function issue20(){
+ let a=ind20()
+ if(!a.ceo)return act20('Директор · 1,5 млн ₽ · запустить','chief',0,true)
+ if(!a.enabled)return act20('Возобновить автопилот','chief',0,true)
+ if(a.why?.startsWith('Лимит')&&liquid20()>room20()&&a.budget<5)return act20('Лимит → '+fmt20(budgets20[a.budget+1])+' за смену','cap',a.budget+1,true)
+ if(a.buys.length<5&&firms20.some((v,i)=>!owns20(i)&&a.sold>=(i+1)*10&&liquid20()>=v[2]))return act20('Доступно поглощение →','tab',4,true)
+ return act20('Открыть производство →','tab',1,true)
+}
+function industryPage20(){
+ let a=ind20(),f=a.f,l=a.tier[f],j=a.job,s=a.study
+ demand20()
+ let head=grid190(sections20.map((n,i)=>act20(n,'tab',i,a.tab===i)).join(''))
+ if(a.tab===5)return head+fundsPage20()
+ let status=card('ET INDUSTRIES · '+a.sold+' поставок',line('Цех',j?model20(j.id).name+' ×'+j.n+' · '+(j.end-now())+' с':'Свободен')+line('КБ',s?model20(s.f*10+s.l).name+' · '+(s.end-now())+' с':'Свободно')+line('Выручка',fmt20(a.sales)))
+ if(!a.tab)return head+card('Следующий шаг',p(!a.enabled?'Запусти директора или собери VANTA 01 вручную в «Моделях».':a.why||'Запуск')+issue20()+p('Директор получает 45 тыс. ₽ за смену. По умолчанию разрешены все пять задач, лимит 25 млн ₽.'))+status+card('Цель · лидер мира',line('Оценка / 1 трлн',fmt20(valuation20()))+bar(valuation20(),1e12)+line('Доля / 80%',market20()+'%')+bar(market20(),80)+p(a.win?'★ Цель достигнута · 10 000 XP':'Оценка складывается из кассы, стоимости поглощений, 5 млн за город и двух оборотов завода. Для победы нужны оба показателя.'))+card('Штаб и завод · '+a.hq+'/5',line('За партию','до '+(1+a.hq**2)+' шт.')+(a.hq<5?act20('Расширить · '+fmt20(hqCost20()),'expand'):'')+p('Уровни увеличивают спрос и партии. Каждый проданный аппарат даёт 2 500 ₽ сервиса за смену до общего потолка 500 млн ₽ до бонусов.')+enter190('Линия франшиз · 7 моделей','tech190'))+card('Журнал',a.log.map(p).join('')||p('Ждём первую партию'))+enter190('Холдинг','group190')
+ if(a.tab===1)return head+status+grid190(series20.map((n,i)=>act20((i===a.hot?'★ ':'')+n+' · '+a.orders[i],'line',i,f===i)).join(''))+card(series20[f],p('Заказов до конца смены · '+a.orders[f]+'. Сборка сразу спишет стоимость доступной партии по спросу и кассе. ★ — повышенный спрос. Нано, пико, CO₂ и свет можно поставить в свободный кабинет, если модель сильнее.')+(l<10&&!s?act20('Открыть '+model20(f*10+l).name+' · '+fmt20(price20[l]*(f?2:1)),'study',f,true):''))+Array.from({length:10},(_,i)=>{
+ let id=f*10+i,m=model20(id)
+ return card(m.name+(i>=l?' · закрыто':' · склад '+a.stock[id]),line('Сборка / продажа',fmt20(m.cost)+' / '+fmt20(m.price))+(i<l?(!j?act20('Собрать до '+Math.min(1+a.hq**2,Math.max(1,a.orders[f]-a.stock[id]))+' шт.','build',id):'')+(a.stock[id]?(a.orders[f]?act20('Продать по спросу','sell',id,true):'')+([0,1,2,6].includes(f)?act20('Установить в сети','install',id):''):''):''))
+ }).join('')
+ if(a.tab===2)return head+status+card('Патенты · '+sum(a.tier)+'/70',p('В каждой серии 10 поколений. КБ работает одновременно с цехом.')+series20.map((n,i)=>line(n,a.tier[i]+'/10')+(a.tier[i]<10&&!s?act20('Исследовать · '+fmt20(price20[a.tier[i]]*(i?2:1)),'study',i):'')).join(''))+['Материалы · −2 п.п. затрат','Оптика · +4% к цене','Расчёты · −8% времени КБ'].map((n,i)=>card(n,line('Уровень',a.lab[i]+'/5')+(a.lab[i]<5?act20('Улучшить · '+fmt20(1e6*4**a.lab[i]),'lab',i):''))).join('')
+ if(a.tab===3)return head+card('Директор завода',line('Оклады за смену',fmt20(wage20()))+act20(!a.ceo?'Нанять · 1,5 млн ₽':a.enabled?'Автопилот включён · остановить':'Включить автопилот','chief',0,!a.enabled)+p('Разрешения · проверка каждые 5 с. Оклады сохраняются на паузе автопилота.')+grid190(['Выпуск','Продажи','Патенты','Клиники','Расширение'].map((n,i)=>act20((a.flags[i]?'✓ ':'○ ')+n,'flag',i,a.flags[i])).join(''))+line('Ушло / доступно',fmt20(a.used)+' / '+fmt20(room20()))+p('Лимит расходов на смену сверх резерва клиник')+grid190(budgets20.map((n,i)=>act20(fmt20(n),'cap',i,a.budget===i)).join('')))+people20.map(([n,v,c,w],i)=>card(n,p(v+' · оклад '+fmt20(w))+(has20(i)?p('✓ В команде'):act20('Нанять · '+fmt20(c),'hire',i)))).join('')
+ return head+card('Доля рынка · '+market20()+'%',p('Каждая сделка добавляет 8 п.п., технологию и минимум три поколения одной серии. Все компании вымышлены.'))+firms20.map(([n,c,v,t],i)=>card(n+' · '+c,p(t+' · '+series20[i+2])+(owns20(i)?p('✓ В составе группы'):a.sold<(i+1)*10?p('Нужно '+(i+1)*10+' поставок · '+fmt20(v)):act20('Поглотить · '+fmt20(v),'buy',i)))).join('')
+}
+
+function paint20(t){
+ const a=ind20(),money=a.tab===5,c=money?'#74ffba':hues20[a.f],h=a.hq
+ let rect=(x,y,w,z,col)=>box(Math.round(x),Math.round(y),w,z,col)
+ let tag=(s,...args)=>caption190(String(s).replace('₽','руб.'),...args)
+ for(let i=0;i<32;i++)rect(0,i*32,1536,32,'rgb('+(15+i*2)+','+(18+i)+','+(49+i*3)+')')
+ for(let i=0;i<95;i++)rect(i*139%1536,127+i*71%380,4,4,i%2?'#ffced5':'#8297ca')
+ for(let z=0;z<80;z++){
+ let x=z*22-60,y=440+Math.floor(Math.sin(z*12.7)*86+Math.cos(z*2.7)*64)
+ rect(x,y,66,680-y,'#28294c');for(let j=y+8;j<650;j+=20)rect(x+4,j,10,7,j%3?'#685395':'#fe9a83')
+ }
+ rect(0,0,1536,123,'#0b1124');rect(0,120,1536,5,c)
+ tag(money?'ET / PRIVATE':'ET / INDUSTRIES',286,76,494,51,c)
+ tag(money?'ПОРТФЕЛЬ   '+fmt20(wallet20()):'ОЦЕНКА   '+fmt20(valuation20()),1010,76,805,44)
+ if(money){
+ rect(66,172,1404,545,'#12182e');tag('ЛИЧНЫЕ АКТИВЫ   /   24 СМЕНЫ',478,246,730,40,c)
+ tag('+'+fmt20(a.income)+' / СМЕНА',1170,246,510,37)
+ let data=a.chart.slice(-23).concat(wallet20()),max=Math.max(1,...data)
+ for(let i=0;i<5;i++)rect(112,310+i*85,1300,2,'#303958')
+ data.forEach((v,i)=>{let H=Math.round(340*v/max);rect(1360-(data.length-1-i)*54,661-H,38,H+3,v<data[i-1]?red190:c)})
+ }else{
+ for(let k=0;k<3;k++){
+ let x=460+k*204,y=540-(k===1?150:70)-h*(k===1?45:33)
+ rect(x+78,y-50,10,60,'#636d9d');rect(x+76,y-54,14,10,t%2<1?'#ff6177':c)
+ rect(x-6,y-6,201,650-y,'#0b1229');rect(x,y,188,650-y,'#244267');rect(x+155,y,33,630-y,'#152344');rect(x,y,189,9,c)
+ for(let i=0;i<5;i++)for(let j=y+24;j<600;j+=28)rect(x+12+i*28,j,19,14,(j+i*3+k)%7<3?c:'#47658c')
+ }
+ rect(50,550,1436,310,'#0c142a');rect(50,548,1436,8,c)
+ tag('ET '+(a.enabled?'● AUTO':'○ MANUAL')+'   /   УР. '+h,360,608,565,38,c)
+ tag('ПОСТАВКИ  '+a.sold+'    •    РЫНОК  '+market20()+'%',1115,608,645,36)
+ for(let i=0;i<7;i++){
+ let x=76+i*199,col=hues20[i],y=666
+ rect(x-5,633,191,202,i===a.f?col:'#2e3958');rect(x,638,181,192,'#151e34')
+ rect(x+50,y+25,81,73,'#7489b4');rect(x+50,y+24,63,70,'#e1edfc')
+ rect(x+59,y+34,43,23,'#0d1530');rect(x+65,y+42,30,7,col)
+ for(let j=0;j<=i;j++)rect(x+59+j*7,y+67,4,12,'#325073')
+ rect(x+112,y-7,10,53,col);rect(x+74,y-8,43,10,col);rect(x+70,y-8,12,22,'#fff')
+ if(a.job&&Math.floor(a.job.id/10)===i)rect(x+73,y+13,5,11,t%1<.5?'white':col)
+ for(let j of [56,111])rect(x+j,y+98,14,10,'#bacbec')
+ tag(series20[i].split(' • ')[1]+' '+a.tier[i],x+90,814,166,28,col)
+ }
+ for(let i=0;i<45;i++)rect(54+(i*32+Math.floor(t*40))%1415,848,17,7,c)
+ let label=a.job?'СБОРКА   '+model20(a.job.id).name+' ×'+a.job.n+'   /   '+(a.job.end-now())+' с':'ВЫБЕРИ АППАРАТ НА ЛЕНТЕ'
+ rect(336,868,864,44,'#0d1124');tag(label,768,901,812,31,c)
+ }
+ if(money)tag('КОШЕЛЁК   '+fmt20(corp190().wallet),768,823,1200,53,c)
+ ribbon190(['ШТАБ','МОДЕЛИ','КОМАНДА','ПОРТФЕЛЬ'])
+}
+function tap20(x,y){
+ let a=ind20(),i=Math.floor((x-40)/366)
+ if(y>=913&&i>=0&&i<4)do20('tab',[0,1,3,5][i])
+ else if(a.tab!==5&&y>=626&&y<=840&&x>=71&&x<1464){a.f=Math.floor((x-71)/199);do20('tab',1)}
+ $('side').hidden=false;render();save()
+}
+
 install170();start(0);render();menu()
 let fraction=0,last=performance.now(),frame=0
 function loop(t){let dt=Math.min(.25,(t-last)/1000);last=t;if(!paused&&!loading){fraction+=dt*speed;if(fraction>=1){while(fraction>=1){tick();fraction--;if(G.time%5===0)save()}render()}}
@@ -4513,7 +4778,7 @@ let a=r.doc?c.rem/c.full:1-c.manual/3;box(x+18,y-86,Math.max(0,Math.round(a*23))
 for(let z=0;z<5;z++){let q=(tm*1.6+z*.2)%1;box(px+z*4-7,py-40*q,8,7,'rgba(255,255,255,'+(1-q)*.8+')')}
 if(Math.sin(tm*19)>.25){box(px-11,py,27,6,'#fff');box(px-1,py-10,6,26,lime)}}
 }}box(x-76,top+54,152,16,ink);box(x-72,top+58,144*(1-c.rem/c.full),8,lime);text(covered105(c,i)?(!r.doc?'✦ Взять луч · 0 ₽':'Курс · 0 ₽ · '+c.rem+' с'):c.pay?'Забрать ₽':!r.doc&&c.manual<3?'✦ '+c.name+' · взять луч':c.name+' · '+c.rem+' с',x,top+251,22,ink,c.pay||!r.doc?lime:aqua)}
-else text(r.wear>=150?'⚠ ТО · '+(200-r.wear)+' сеанс.':r.study?'Учёба '+r.study+' с':r.clean?'Уборка':models(i)[r.l-1],x,top+251,20,aqua)
+else text(r.wear>=150?'⚠ ТО · '+(200-r.wear)+' сеанс.':r.study?'Учёба '+r.study+' с':r.clean?'Уборка':(r.etModel20||models(i)[r.l-1]),x,top+251,20,aqua)
 }
 text(titles[i],x,top+37,24,r?'white':'#dce2ff')
 if(page()==='r'+i){ctx.strokeStyle=lime;ctx.lineWidth=6;ctx.strokeRect(x-167,top+4,334,275)}
