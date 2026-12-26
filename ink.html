@@ -1,4 +1,4 @@
-<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>INK INVASION • Tokyo 0.5</title>
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>INK INVASION • Tokyo 0.5.1</title>
 <style>*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none}body{margin:0;background:radial-gradient(#23173b,#070817);display:grid;place-items:center;height:100dvh;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);overflow:hidden;color:white;font: bold 15px Arial}main{position:relative;width:min(100vw,56.25dvh);height:min(177.77vw,100%);overflow:hidden;box-shadow:0 0 60px #0008}canvas{width:100%;height:100%;display:block}section{position:absolute;inset:0;background:linear-gradient(#07061511,#0a0820dd 36%,#070818f2);display:flex;flex-direction:column;justify-content:center;padding:7%;text-align:center;gap:10px}section:empty{display:none}h1{font:1000 italic clamp(36px,7dvh,67px)/.89 Arial;margin:8px 0;letter-spacing:-2px;text-shadow:4px 5px #b12065}b{color:#c2ff33}small{color:#5cefff;letter-spacing:2px}p{line-height:1.4;margin:6px;color:#e7dcff;font-size:min(4vw,2.1dvh)}button{font:900 16px Arial;background:#bfff35;border:0;border-bottom:5px solid #72a219;padding:15px;cursor:pointer;color:#111427;border-radius:9px}button.alt{color:white;background:#22223e;border:1px solid #545479;padding:11px}button em{display:block;font:14px Arial;color:#cdf;margin-top:4px}#ult{position:absolute;bottom:3%;right:5%;border-radius:50%;width:18%;aspect-ratio:1;background:#18182d;color:#c0ff32;border:4px solid;font-size:24px;padding:0}#ult:disabled{color:#bbb;border-color:#59536b;font-size:16px}#pause{position:absolute;right:0;top:0;width:15%;height:8%;background:none;color:white;border:none;padding:0}#ult{bottom:3.75%;right:5.5%;width:16.5%;border:none;font-size:33px}#pause{height:6%;width:12%}section{gap:min(1.7dvh,12px);background:linear-gradient(#0b081633,#0e0b26e8 45%,#080719f2)}#file{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}section:has(h1){justify-content:end;padding-bottom:9%}h2{margin:0}@media(max-height:560px){button{padding:9px}p{margin:2px}h1{font-size:30px}}main{aspect-ratio:9/16}#ult,#pause{opacity:0}section{overflow:auto;touch-action:pan-y}section>*{flex-shrink:0}@media(max-height:500px){section,section:has(h1){justify-content:safe center;padding:3%}button.alt{padding:6px}button em{font-size:12px}}#dash{position:absolute;bottom:15%;right:7%;width:13%;aspect-ratio:1;border:2px solid #54faff;color:#72ffff;background:#0a0927d9;border-radius:50%;font-size:21px;padding:0}#dash:disabled{opacity:.55;font-size:15px}a{color:#67efff;font-size:14px;text-decoration:none;padding:6px}section:not(:empty)>button{animation:appear .18s ease-out}@keyframes appear{from{transform:translateY(7px);opacity:.2}}section:has(h1){justify-content:safe center;padding:5%;overflow:auto}section{gap:min(1.2dvh,9px)}button.map{padding:12px 4px;font-size:15px}button.map:nth-of-type(2){background:#5cefff;border-color:#1482bb}button.map:nth-of-type(3){background:#ff9583;border-color:#c84260}h1{font-size:min(8vw,5dvh)}input[type=range]{width:55%;accent-color:#caff38;vertical-align:middle}section{background:linear-gradient(#0b0816aa,#0e0b26fa 45%,#080719fa);justify-content:safe center;padding:5%;gap:min(1.1dvh,9px)}section *{touch-action:pan-y}button{font-size:clamp(12px,2dvh,16px)}.bank,.bar{display:flex;justify-content:space-between;align-items:center;color:#72faff;letter-spacing:1px;font:bold 14px monospace;gap:4px}strong{float:right;color:#ffd752}button.item,.item{background:#1c1c38;color:white;border:1px solid #47476e;text-align:left;padding:clamp(8px,1.6dvh,14px);border-radius:8px}.item.active{background:#223631;border-color:#bcff34}.item em{display:block;color:#cecee7;font:13px/1.2 Arial;margin-top:5px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.bar button,.bar button.alt{flex:1;padding:10px 0;font-size:13px}.red{background:#ff636e;border-color:#bf3376}button.on{padding:10px}h1{font-size:min(9vw,5.7dvh)}.grid .alt{color:#c6ff32}button:active{transform:translateY(2px)}@media(max-height:650px){section,section:has(h1){gap:5px;padding:3%}button.alt,button.map{padding:7px}button em{font-size:12px}p{margin:2px}}</style>
 <main><canvas width=720 height=1280></canvas><button id=pause hidden>Ⅱ</button><button id=ult hidden>ϟ</button><button id="dash" hidden>»</button><section></section></main>
 <audio preload="auto" src="ink.mp3"></audio><input hidden type=file accept="audio/*"><script>
@@ -133,10 +133,27 @@ function detonate(){tone(152,32,.34,.19);tone(190,45,.24,.055,'sawtooth');tone(7
 const END=167,BOSS=142
 track.loop=true;track.volume=.64
 function audioPlay(){if(track.src)track.play().catch(()=>{})}
-upload.onchange=()=>{let file=upload.files[0];if(!file)return;if(track.src.startsWith('blob:'))URL.revokeObjectURL(track.src);track.src=URL.createObjectURL(file);track.loop=true;track.volume=.55;document.querySelector('#file').textContent='♫ '+file.name}
+const songs=['INK','INK 2','SHAT','CONTRA'],files=['ink.mp3','ink2.mp3','shat.mp3','contra.mp3']
+let playing=0,localTune=false,dayRun,dayGoal,dayGranted=false
+function today(){let d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)}
+function daily(){let d=today();return P.claim===d?'★ Задание дня выполнено':'◆ 150　 /　 Убей '+(200+50*(d%4))+' врагов за бой'}
+function song(i,play=false){
+ if(i===-1)i=boss?3:zone
+ if(playing!==i){if(track.src.startsWith('blob:'))URL.revokeObjectURL(track.src);track.src=files[i];playing=i}
+ track.loop=true;if(play)audioPlay()
+}
+function jukebox(){
+ state('dj',bank()+'<h2>INK RADIO</h2><p>Выбери трек для всех боёв или включи автоматическую смену.</p>'+
+ btn05((P.dj===-1&&!localTune?'✓ ':'')+'Авто · по районам','selectSong(-1)','on')+
+ songs.map((s,i)=>btn05((playing===i?'▶　':'')+s+'<em>'+(['Сибуя','Доки','Крыша','Все боссы'][i])+'</em>','selectSong('+i+')','item'+(P.dj===i&&!localTune?' active':''))).join('')+
+ '<button class=alt id=file onclick="upload.click()">♫ Свой файл</button>'+btn05('← В меню','menu()'))
+}
+function selectSong(i){localTune=false;P.dj=i;saveP();song(i);jukebox();track.currentTime=0;track.muted=muted=false;audioPlay()}
+function cycleSong(el){localTune=false;P.dj=(playing+1)%4;saveP();song(P.dj);el.textContent='♫ '+songs[playing]+'　 ≫'}
+upload.onchange=()=>{let file=upload.files[0];if(!file)return;if(track.src.startsWith('blob:'))URL.revokeObjectURL(track.src);track.src=URL.createObjectURL(file);playing=4;localTune=true;track.loop=true;document.querySelector('#file').textContent='♫ '+file.name;audioPlay()}
 function sound(){muted=!muted;track.muted=muted;document.querySelector('#audio').textContent=muted?'Звук выключен':'Звук включён'}
 function warn(s){toast=s;ttl=1.5}
-let profile={cash:0,hero:0,gun:0,heroes:3,guns:1,up:[0,0,0,0],seen:0,runs:0},storageOK=true
+let profile={dj:-1,cash:0,hero:0,gun:0,heroes:3,guns:1,up:[0,0,0,0],seen:0,runs:0},storageOK=true
 try{Object.assign(profile,JSON.parse(localStorage.getItem('ink05')||'{}'))}catch{storageOK=false}
 const P=profile,heroes=[
  ['ВИКТОР','+1 к пробою луча',0,lime],
@@ -148,13 +165,13 @@ const lab=[['Живучесть','+1 ♥',2,150],['Сбор','+15 к радиу�
 const fusions=[['ЗУБЫ ОНИ',2,'Двойное кольцо пил'],['МИННОЕ ПОЛЕ',4,'После подрыва вылетает ракета'],['ГРОЗА',1,'Цепь вдвое чаще и длиннее'],['СВЕРХНОВАЯ',0,'Второй взрыв с большим радиусом']]
 let hard=false,fused=false,tally=0,prize=0,elite=null,nextHunt=35,cdGun=0,shield=0,disc=null,ray=null,notice05='',settled=false
 function saveP(){try{localStorage.setItem('ink05',JSON.stringify(P));storageOK=true}catch{storageOK=false}}
-function bank(){return '<div class=bank><span>INK　 /　 0.5</span><strong>◆ '+P.cash+'</strong></div>'+(storageOK?'':'<small>Память браузера недоступна</small>')}
+function bank(){return '<div class=bank><span>INK　 /　 0.5.1</span><strong>◆ '+P.cash+'</strong></div>'+(storageOK?'':'<small>Память браузера недоступна</small>')}
 function btn05(title,fn,style='alt'){return '<button class="'+style+'" onclick="'+fn+'">'+title+'</button>'}
 function menu(){
  reset();state('menu',bank()+'<h1>INK <b>INVASION</b></h1><p>'+heroes[P.hero][0]+'　 /　 '+guns[P.gun][0]+'　 ·　 Рекорд '+best+'</p>'+
  zones.map((a,i)=>btn05('0'+(i+1)+'　 '+a+'　 /　 '+kings[i]+(won&(1<<i)?' ★':''),'zone='+i+';loadout()','map')).join('')+
  '<div class=grid>'+btn05('Герои','shop(0)')+btn05('Оружие','shop(1)')+btn05('Прокачка','shop(2)')+btn05('Секреты · '+fusions.filter((a,i)=>P.seen>>i&1).length+'/4','shop(3)')+'</div>'+
- '<p>Веди пальцем или WASD　 /　 Автоогонь<br>Рывок » или Shift　 /　 Разряд ϟ или пробел</p><button class=alt id=file onclick="upload.click()">♫ Сменить трек</button><a href="index.html">← Все игры</a>')
+ '<p>Веди пальцем или WASD　 /　 Автоогонь<br>Рывок » или Shift　 /　 Разряд ϟ или пробел</p><small style="letter-spacing:0">'+daily()+'</small><button class=alt onclick="jukebox()">♫ INK RADIO　 /　 '+(localTune?'Свой файл':P.dj===-1?'Авто':songs[P.dj])+'</button><a href="index.html">← Все игры</a>')
 }
 function shop(tab,msg=''){
  let catalog=[heroes,guns,lab,fusions][tab],key=tab?'guns':'heroes',slot=tab?'gun':'hero'
@@ -184,9 +201,9 @@ function income(win){return (Math.floor(kills/4)+Math.floor(t/5)+prize+(win?90+z
 function finish(win){
  if(settled)return;settled=true
  if(win){track.loop=false;won|=1<<zone}
- let pay=income(win);P.cash+=pay;P.runs++;best=Math.max(best,kills);saveP()
+ let dailyPay=dayGranted&&P.claim!==dayRun&&kills>=dayGoal?150:0;if(dailyPay)P.claim=dayRun;let pay=income(win)+dailyPay;P.cash+=pay;P.runs++;best=Math.max(best,kills);saveP()
  try{localStorage.ink04wins=won;localStorage.ink021=best}catch{}
- state('end',bank()+'<h1>'+(win?won===7?'ТОКИО СПАСЁН':'РАЙОН ЗАЧИЩЕН':h.hp?(t>=END?'ВРЕМЯ ВЫШЛО':'ЭВАКУАЦИЯ'):'ТУШЬ ПОБЕДИЛА')+'</h1><h2>+ ◆ '+pay+'</h2><p>'+kills+' врагов　 /　 серия ×'+peak+'　 /　 '+Math.floor(t)+' с<br>Охота +'+prize+(win?'　 /　 Босс +'+(90+zone*25):'')+(hard?'　 /　 Всё ×2':'')+'<br>'+(fused?fusions[kit][0]:'1 ◆ за 4 врагов и за каждые 5 с')+'</p>'+
+ state('end',bank()+'<h1>'+(win?won===7?'ТОКИО СПАСЁН':'РАЙОН ЗАЧИЩЕН':h.hp?(t>=END?'ВРЕМЯ ВЫШЛО':'ЭВАКУАЦИЯ'):'ТУШЬ ПОБЕДИЛА')+'</h1><h2>+ ◆ '+pay+'</h2><p>'+(dailyPay?'★ Задание дня +150 ◆<br>':'')+kills+' врагов　 /　 серия ×'+peak+'　 /　 '+Math.floor(t)+' с<br>Охота +'+prize+(win?'　 /　 Босс +'+(90+zone*25):'')+(hard?'　 /　 Всё ×2':'')+'<br>'+(fused?fusions[kit][0]:'1 ◆ за 4 врагов и за каждые 5 с')+'</p>'+
  (win&&won!==7?btn05('Следующий район →','zone=zones.findIndex((a,i)=>!(won&(1<<i)));loadout()','map'):'')+btn05('Повторить','start()','on')+btn05('Магазин','shop(1)')+btn05('В меню','menu()'))
  beep(win?940:130,.4)
 }
@@ -252,9 +269,9 @@ h.max=h.hp=5+P.up[0]-(hard?2:0);h.mag+=15*P.up[1];h.rate*=1-.04*P.up[2];if(!P.he
 if(hard)HP=Math.ceil(1.25*HP)
 nextWave=9;level=1;charge=P.up[3]*20;goal=6;boss=null;bonus=0
 }
-function start(){try{ac??=new AudioContext();ac.resume()}catch{}reset();track.loop=true;if(track.src)track.currentTime=0;state('play');beep(680);for(let i=0;i<11;i++)add(1,i*.57,158+i%3*25)}
-function freeze(){if(mode==='play')state('pause','<small>ПАУЗА　 /　 '+zones[zone]+'</small><p>Уходи из красной полосы в последние 0,24 с — получишь замедление и двойной урон.<br>Улучши одну ветку трижды для эволюции.</p><button onclick="state(\'play\')">Продолжить</button><label>Музыка　<input aria-label="Музыка" type=range min=0 max=1 step=.01 value="'+track.volume+'" oninput="track.volume=+this.value"></label><label>Эффекты　<input aria-label="Эффекты" type=range min=0 max=1 step=.01 value="'+fxVol+'" oninput="fxVol=+this.value;beep(680)"></label><button class=alt id=audio onclick="sound()">Звук '+(muted?'выключен':'включён')+'</button><button class=alt onclick="finish(false)">Завершить и забрать ◆</button>')}
-pause.onclick=freeze;document.addEventListener('visibilitychange',()=>{if(document.hidden){if(mode==='pick'){hiddenPause=true;track.pause()}else if(mode==='end')track.pause();else freeze()}else if(hiddenPause&&mode==='pick'){hiddenPause=false;audioPlay()}})
+function start(){try{ac??=new AudioContext();ac.resume()}catch{}reset();dayRun=today();dayGoal=200+50*(dayRun%4);dayGranted=P.claim===dayRun;if(!localTune)song(P.dj);track.loop=true;if(track.src)track.currentTime=0;state('play');beep(680);for(let i=0;i<11;i++)add(1,i*.57,158+i%3*25)}
+function freeze(){if(mode==='play')state('pause','<small>ПАУЗА　 /　 '+zones[zone]+'</small><p>Уходи из красной полосы в последние 0,24 с — получишь замедление и двойной урон.<br>Улучши одну ветку трижды для эволюции.</p><button onclick="state(\'play\')">Продолжить</button><button class=alt onclick="cycleSong(this)">♫ '+(songs[playing]||'Свой файл')+'　 ≫</button><label>Музыка　<input aria-label="Музыка" type=range min=0 max=1 step=.01 value="'+track.volume+'" oninput="track.volume=+this.value"></label><label>Эффекты　<input aria-label="Эффекты" type=range min=0 max=1 step=.01 value="'+fxVol+'" oninput="fxVol=+this.value;beep(680)"></label><button class=alt id=audio onclick="sound()">Звук '+(muted?'выключен':'включён')+'</button><button class=alt onclick="finish(false)">Завершить и забрать ◆</button>')}
+pause.onclick=freeze;document.addEventListener('visibilitychange',()=>{if(document.hidden){if(mode==='pick'){hiddenPause=true;track.pause()}else if(mode==='end'||mode==='dj')track.pause();else freeze()}else if(hiddenPause&&mode==='pick'){hiddenPause=false;audioPlay()}})
 const perks=[['ИМПУЛЬС','+1 к урону','ПЛАЗМА · урон по области'],['ТУРБО','Между выстрелами на 18% меньше времени','ШТОРМ · луч бьёт в обе стороны'],['ПРОБОЙ','Ещё 2 цели на одной линии','ЦЕПЬ · разряд в ближайшую цель'],['АКАИ','Дракон бьёт на 2 сильнее','ИНФЕРНО · взрыв и охота на босса'],['РАКЕТЫ','Ещё одна ракета каждые 2,6 с','КАСКАД · тройной залп и взрыв шире'],['МАГНИТ','Радиус сбора +32','ВИХРЬ · собирает всю арену'],['РЕМОНТ','Восстанови 2 сердца','']]
 let offer
 function choose(){level++;xp-=goal;goal+=level<7?3:6;let pool=ev.map((v,i)=>i).filter(i=>ev[i]<3);if(h.hp<h.max)pool.push(6)
@@ -271,7 +288,7 @@ foes.push(e);if(id===4)boss=e;return e}
 function spark(x,y,col,n){for(let i=0;i<n&&particles.length<320;i++){let a=R()*pi*2,v=38+R()*152;particles.push({x,y,vx:v*Math.cos(a),vy:v*Math.sin(a),life:.16+R()*.3,col:i%3===0?ink:col,w:2+R()*4})}}
 function hit(e,n){
 if(!e||e.hp<=0)return;e.hp-=n;e.hit=.08;fx.push({x:e.x,y:e.y-10,n:n*32,life:.36})
-if(e.hp<=0){kills++;if(P.hero===3&&kills%80===0&&h.hp<h.max){h.hp++;warn('КИЦУНЭ +1 ♥')}
+if(e.hp<=0){kills++;if(!dayGranted&&kills>=dayGoal){dayGranted=true;warn('ЗАДАНИЕ ДНЯ　+150 ◆');confirmFX(true)}if(P.hero===3&&kills%80===0&&h.hp<h.max){h.hp++;warn('КИЦУНЭ +1 ♥')}
 if(e.gold&&e.until>=t){prize+=50;warn('ОХОТА +50 ◆');confirmFX(true)}streak=delay>0?streak+1:1;peak=Math.max(peak,streak);delay=1.35;gems.push({x:e.x,y:e.y});charge=Math.min(100,charge+3);spark(e.x,e.y,e.id===1?cyan:pink,13);if(streak%15===0){warn('КОМБО ×'+streak+'   /   МАГНИТ');for(let g of gems)g.catch=true;beep(1120)}}
 }
 function boom(o,r,n,col){shock.push({x:o.x,y:o.y,r,col,life:.32});spark(o.x,o.y,col,12);for(let e of foes)if(dist(o,e)<r)hit(e,n)}
@@ -303,7 +320,7 @@ dashBtn.disabled=cd>0;let txt=cd?String(Math.ceil(cd)):'»';if(dashBtn.textConte
 for(let a of trail)a.life-=dt;trail=trail.filter(a=>a.life>0)
 if(rush>0){trail.push({x:h.x,y:h.y,life:.17});move(h,dx,dy,530*Math.min(dt,rush));rush-=dt}
 else move(h,u/l,v/l,(P.hero===1?177:158)*dt);h.running=!!(u||v);if(h.running)h.walk+=dt
-if(t>=BOSS&&!boss){add(4);beep(125,.6);warn(kings[zone]);shake=4}
+if(t>=BOSS&&!boss){add(4);if(!localTune&&P.dj===-1)song(3,true);beep(125,.6);warn(kings[zone]);shake=4}
 if(t>=nextWave&&!boss){
 if(nextWave===61||nextWave===107){
 h.hp=Math.min(h.max,h.hp+1);warn('ЭЛИТА  /  +♥');for(let j=0;j<5;j++){let g=add(3,j*pi*.4);if(g){g.hp=48;g.guard=true;g.r=20}}
@@ -346,7 +363,7 @@ c.save();if(shake>0)c.translate((R()-.5)*shake,(R()-.5)*shake)
 rect(0,0,360,640,ink)
 if(zone)city();else if(street.width)c.drawImage(street,0,0,street.width,street.height*.4,0,35,360,166);if(!zone&&street.width)c.drawImage(street,0,street.height*.4,street.width,street.height*.6,0,201,360,439)
 for(let i=0;i<24;i++){let x=(i*67+Math.sin(t+i)*11)%360,y=42+(i*83+t*23)%543;rect(x,y,2,1.2,'#ffb8d688')}
-if(['menu','kit','shop'].includes(mode)){c.restore();return}
+if(['menu','kit','shop','dj'].includes(mode)){c.restore();return}
 for(let e of foes)if(e.wind>0){
 let x=e.x+e.u*e.range,y=e.y+e.v*e.range
 line(e.x,e.y,x,y,e.r*2+12,e.wind<.24?'#ff17496e':'#ff315338')
@@ -384,6 +401,7 @@ let secs=Math.max(0,Math.ceil(END-t));label('0'+Math.floor(secs/60)+':'+String(s
 sprite(3,256,15,28);label(kills,292,21,16)
 label('LV '+level,55,33,9,cyan);rect(74,26,240,7,'#343455');rect(75,27,238*Math.min(xp/goal,1),5,cyan)
 outline('◆ '+income(false)+(hard?' ☠':''),45,53,12,'#ffde49')
+if(P.claim!==dayRun)outline(dayGranted?'★ +150':kills+' / '+dayGoal,305,53,12,lime)
 if(boss){rect(0,112,360,21,'#100d23ef');label(kings[zone],25,127,9,pink);rect(48,120,299,6,'#564264');rect(48,120,299*Math.max(0,boss.hp/HP),6,pink)}
 if(ttl>0)outline(toast,180,155,14,lime);else if(delay>0&&streak>=4)outline('СЕРИЯ ×'+streak,180,153,15,'#ffdd60')
 else if(t<5||t>BOSS-5&&!boss)outline(t<5?'СОБЕРИ ИХ В ЛИНИЮ':'БОСС БЛИЗКО',180,153,13,cyan)
